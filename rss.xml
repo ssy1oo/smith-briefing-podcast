@@ -26,7 +26,112 @@
       <title>Smith 早间通勤 AI 简报</title>
       <link>https://ssy1oo.github.io/smith-briefing-podcast/</link>
     </image>
-    <lastBuildDate>Tue, 08 Dec 2026 08:21:35 +0800</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 08:10:26 +0800</lastBuildDate>
+    <item>
+      <title>12/9 早间通勤 AI 简报：科技与 AI 热闻、GitHub 开源项目、副业拆解与效率工作流</title>
+      <itunes:title>12/9 早间通勤 AI 简报：科技与 AI 热闻、GitHub 开源项目、副业拆解与效率工作流</itunes:title>
+      <itunes:author>Smith AI 秘书</itunes:author>
+      <itunes:summary>云扬：早安 Smith，今天是十二月九号星期三。我和晓伊继续在路上陪你听。</itunes:summary>
+      <description>云扬：早安 Smith，今天是十二月九号星期三。我和晓伊继续在路上陪你听。
+
+# 2026-12-09 早间通勤科技与 AI 语音简报
+
+云扬：早安 Smith，今天是十二月九号星期三。我和晓伊继续在路上陪你听。
+
+晓伊：还是四块：科技和 AI 热闻、开源项目、赚钱副业，再加「利用类」一句话。昨天讲过阿里的哈皮万视频模型，还有盖特哈布副驾驶的融合模式；开源讲了花叔的反转叉插件，副业拆过胡克德。今天全换新的。
+
+云扬：先讲谷歌昨天刚发的。谷歌十二月八号推出了新一代图像模型，名字叫纳米香蕉三。官方博客说，这是他们目前最好、也最精准的图像模型。它主打的变化就一个：以前改图，动一个细节，经常整张图都被重新画一遍；现在你可以只挑出画面里的某一个东西，只改它，别的地方不动。
+
+晓伊：怎么挑？得写一大段描述吗？
+
+云扬：不用。官方写，你点一下、随手画一圈，或者用一句话描述，它都能认出那个物体的边界，把它单独拎出来改，画面其余部分完全不动。官方举的例子挺具体：换掉海报上的标题，排版不乱；把一个产品挪个位置，光线会跟着自动调；按一个精确的颜色代码给素材换色；还能把标志导出成透明背景。
+
+晓伊：还有别的吗？听着有点像设计软件里的图层。
+
+云扬：对，它真的能拆图层。你可以让它把一张平的图，拆成背景、物体和文字这几层，而且被挡住的那部分，它会补上，这样你改一层，不影响别的层。在开发者接口和谷歌的创意工具弗洛，还能输出矢量图，里面的文字是活的，可以重新写、换样式、挪位置。阴影会跟着动，标签能贴着曲面走。另外它也改进了几样老本事：连续改好几轮，构图不容易跑偏；同一个人物、同一个产品，换场景也认得出是同一个；图里的文字更清楚，还能把图里的文案直接翻成别的语言。清晰度方面，原生出一千和两千像素的图，可以放大到四千和八千。
+
+晓伊：那在哪儿能用？国内方便吗？
+
+云扬：官方写的是，从昨天起在全球陆续推开。普通人可以在双子座应用、谷歌搜索和双子座笔记本里试；谷歌人工智能专业版、超级版这些付费订阅，还能在谷歌文档、幻灯片和云盘里用。开发者走接口，是付费档；谷歌人工智能工作室，要有付费接口密钥，或者是付费订阅。它也在接进阿多比、菲格玛的编织、康菲和虚幻引擎这些创作工具。国内能不能直接用，官方没单独说，我们也不替它下结论。每张生成或修改过的图，都带隐藏的合成身份证水印和内容凭证，可以查它是不是人工智能做的或者改过的。有一点要说明：人物和产品在多次修改里更一致，这是谷歌自己的说法，我们没有上手测过。启发就一句：图像生成正在从「一次出一张图」，变成「像在设计软件里一层一层改」；做产品图、海报、社交配图的人，值得去试一下只改一个东西这个能力。
+
+晓伊：另一条呢？听说好几家大公司一起发了一封公开信？
+
+云扬：对，是十二月七号，开放人工智能公司、微软、英伟达和诺申，一起发了一封公开信，叫「可互通上下文」。关注名单里的阿荣，昨天晚上九点，北京时间，也转述了这件事。信里说的「上下文」，指的是让智能体真正好用的那些东西：你的习惯和偏好，你信任哪些资料，你怎么干活，一封好邮件长什么样。
+
+晓伊：那「可互通」是什么意思？
+
+云扬：意思是，这些东西能在不同公司的智能体之间搬来搬去。信里举了三个例子：一份知识库，很多个智能体一起用；插件、技能和指令，只存一份，哪个智能体都能拿来用；一个智能体写出来的文档和成果，另一个智能体能接着用。他们承诺的是，已经有的标准，比如模型上下文协议、智能体说明文件、智能体技能、智能体插件，他们会采用，也会扩展；还没有标准的地方，大家一起定。
+
+晓伊：那是不是以后聊天记录、记忆，也能跟着一起搬走？
+
+云扬：这一点要听清楚。信里专门写了，不是所有数据都需要互通：对话历史、记忆、个性化，还有平台内部的状态，用户和平台可能都希望留在原来那个智能体或平台里。所以别指望聊天记录和记忆能跟着搬家。还有两点：这是一份承诺，不是已经定好的标准，没有具体的技术规范，没有时间表，也没有一个管理机构；而且模型上下文协议和智能体技能，最早是安特罗皮克推出来的，这次名单上没有安特罗皮克。启发是：如果你现在就把给智能体的指令、技能和资料，写成普通的文件存着，以后换工具，被一家锁住的可能性就小一些。
+
+晓伊：开源今天讲哪个？关注名单这轮有新分享吗？
+
+云扬：有，还是花叔。他昨天晚上八点四十一分，北京时间，发帖说，他早就关注的一个英文优兔博主，人工智能实验室，推荐了他的开源项目，花叔莫申，那期视频有十七万播放。花叔自己说，这个做产品宣传动画的小开源项目，数据一直超出他预期，毕竟他好久没怎么宣传了。
+
+晓伊：花叔莫申，是做什么的？
+
+云扬：它是一个给编程智能体装的技能包。仓库说明写得很直白：让你的智能体做动画、作曲，还能指着画面改。你跟克劳德代码、科德克斯这类智能体说一句，「给我的产品做个三十秒的发布片」，它会先读你的产品，给你三个方向挑，写出整支片子，自己写谱配乐，然后在浏览器里打开一个编辑器等你。哪里不满意，在画面上点一下，写下要改什么，它就只改那一处。
+
+晓伊：片子是用视频生成模型做的吗？
+
+云扬：不是。说明写，一支片子就是一个网页文件，画面用代码画，不调用视频生成模型，每一帧只由代码和时间决定。配乐这块比较有意思：智能体先写一份纯文本的乐谱，乐谱里的标记对齐每个场景，再由三角钢琴、弦乐和鼓组的采样演奏出来；配乐全部在你自己电脑上生成，不调用任何收费接口。它还带了二十三种音效，比如落地、打字、盖章，画面上东西落地的那一帧，配一个声音。
+
+晓伊：它怎么保证片子不难看？
+
+云扬：仓库说，这个技能包最大的一块，是导演方法，不是模板。他们拿二十一支真实的发布片，用工具逐支量切点、节拍和响度；又拆了一百四十二支高互动的发布片和动效片，整理出二十种运动语言。开工前先写一张节奏单：三秒内要有钩子，中间要有一次爆发。交付前还有检查，比如查被裁切、被盖住的字，查成片里一闪而过的画面。花叔还举了一个例子：把背后的模型换成深度求索的一个轻量版本，做一支二十二秒的动效片，给了三轮意见，前后不到半小时，按当时的价格花了一块九毛五。这是花叔自己的记录，我们没有复现。
+
+晓伊：普通人电脑能跑吗？星多不多？
+
+云扬：门槛要分开听。需要二十二以上版本的节点环境，电脑上装好克罗姆这类浏览器，还要装视频处理工具。说明写，目前只在苹果电脑系统上实测过。许可是比较宽松的麻省理工许可。星数我们今天早上核过，大约三千五百四十七个星，三百六十七个分支复制；十月十八号创建，最近一次代码推送是昨天中午十一点五十九分，北京时间。最新的发布版本是零点六点一，十一月二十三号发的。我们今天没有自己装过，所以不评价成片质量。启发是：如果你想给自己的产品做一支像样的宣传片，又不想花外包的钱，这是一个值得试的开源技能；但它本质是让编程智能体去写动画代码，第一次跑之前，先把环境装齐。
+
+晓伊：副业今天拆哪条？最好有刚核对过的进账。
+
+云扬：有一条，昨天刚出现在核对网站的新收录列表里，而且跟你熟的方向很近：盯品牌在人工智能回答里怎么被提到。产品叫门申斯。核对页写，它帮品牌和代理商看清楚，聊天吉皮蒂、双子座、克劳德和珀普莱克西蒂这些人工智能助手，怎么谈论他们和他们的竞争对手：曝光度、和对手比的声量占比、情绪倾向、被引用的来源，还有人工智能带来的流量和爬虫数据。另外有一档给代理商的白标版本。
+
+晓伊：怎么收费？
+
+云扬：核对页写的标价是按月订阅：入门档四十九美元，专业档九十九美元，商业档一百九十九美元，代理商档三百九十九美元；按提示词用量算的套餐，最高到每月一千九百九十九美元；也有年付。面向的是搜索优化代理商、顾问、企业内部的营销团队和软件品牌。
+
+晓伊：进账对过了吗？
+
+云扬：进账对过了。核对页是用一家叫波拉的收款服务接口核的。累计收款大约二十五万九千五百五十四美元；近三十天进账大约八千九百零二美元；当前按月经常性收入大约九千五百一十七美元，大约八十四个有效订阅。我再分开讲一遍：二十五万九千五百五十四，是累计；八千九百零二，是近三十天进账；九千五百一十七，是当前还有效的订阅折成的月跑速。三个数不能互相替代，更不能听成利润。
+
+还有一个趋势要听。核对页的按月收入时间线是：今年一月大约一万九千六百九十八美元，四月大约一万四千三百九十九，七月大约一万三千八百七十五，十月大约一万零五十八，十一月大约八千九百九十四；十二月到八号大约三千二百七十七美元，十二月还没过完，不能跟整月比。整体是从年初一路往下走的。创始人自己留言说，收入比二零二五年底的高峰低，是因为他们停了营销，去专心做新项目；现在要把代码、域名、品牌和客户一起卖掉。核对页还有一个近三十天利润率百分之七十八的字段，我们不把它当成已经核对过的净利润。创始人写的是欧加什，二零二五年六月成立，自己掏钱做，没有融资。
+
+晓伊：那对我们有什么启发？
+
+云扬：启发是：品牌想知道人工智能怎么介绍自己，这件事有人愿意按月付钱，而且累计收款到了二十多万美元；但收入从年初一路往下，创始人自己说是停了营销。所以「需求存在」和「生意一直在涨」，是两回事。另外它卖的是面向海外品牌和代理商的服务，换到国内市场能不能收上钱，这一页没有给答案。
+
+晓伊：利用类呢？
+
+云扬：利用类还是那句：待 Smith 确认具体范围。细节等你确认后再展开。
+
+晓伊：好，备注记下了。今天星期三，路上小心，我们明天早上见。
+
+云扬：嗯，周三也慢一点。今天就到这儿。
+
+备注：利用类仍待 Smith 确认具体范围。本期不催粉象方山、豆芽日常运营。关注名单（gaoqian2580、hezhiyan7、bourneliu66、miles_mazy、aronhouyu、AlchainHust、sandmrk、realchendahuang、godofprompt、hboot0230）在 2026-12-07T16:00:00Z 至 2026-12-09 早间以 `(url:github.com OR github) -is:reply` 检索，已翻完结果页（第一页 6 条且有 next_token；第二页 result_count=0、无 next_token）。命中：@AlchainHust 2026-12-08T13:00:02Z 英文版 Antigravity 橙皮书（github.com/alchaincyf/antigravity-orange-book，40 星，为手册非软件项目）；2026-12-08T12:41:55Z 称 YouTube 博主 AI LABS 推荐 Huashu-Motion 且视频 17 万播放（github.com/alchaincyf/huashu-motion），作为本期开源主讲；2026-12-08T07:40:07Z 女娲 skill 突破 40k 星（2026-04 创建的老项目里程碑）；2026-12-08T02:53:15Z 中文 Antigravity 橙皮书；@aronhouyu 2026-12-08T04:27:40Z 列出 AI 做视频开源仓库（motion-design-skill、motiondivision/motion、remotion-dev/skills、hairline 等，正文截断）；@AlchainHust 2026-12-08T00:03:59Z X Article 企业 AI 转型（昨期已记录，非项目）。
+
+纳米香蕉三 Nano Banana 3：Google 官方博客 Introducing Nano Banana 3，Dec 08, 2026，作者 Bea Alessio、Nicole Segaran（https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/ ）。已核：our best and most precise image model yet；isolate object pixel boundaries from a simple tap, doodle, or prompt，rest of the scene completely untouched；split flat image into layers (background, objects, text)，fills in what was hidden；recolor with specific hex code，restyle text by naming a font；transparent backgrounds；SVG outputs in the API or Google Flow，fully editable text，adaptive scene effects；multi-turn consistency；subject consistency；text rendering and localization；native 1K and 2K，upscale up to 4K and 8K；SynthID watermark and C2PA Content Credentials；rolling out globally：Gemini app、Google Search、Gemini Notebook；Google AI Pro/Ultra/AI Pro for Education：Google Pics、Docs、Slides、Drive；Google Flow；builders：Antigravity、Gemini API paid tier、AI Studio with paid API key or Pro/Ultra；partners Adobe、Comfy、Figma Weave、Unreal Engine。正文未讲国内可用性（官方未单独说明）。
+
+可互通上下文 Interoperable Context：公开信 https://interoperable-context.org/en/letter ，Last updated December 7, 2026。X News 故事 NVIDIA, OpenAI, Microsoft, and Notion Launch Interoperable Context Group（updated 2026-12-08T21:03:33Z）点名四家；The Independent AI 2026-12-08 汇总：pledge, not a standard yet: no spec, timeline or governing body；conversation history and memories may stay private；Anthropic is not on the list。@aronhouyu 2026-12-08T13:00:49Z（北京时间 21:00）转述。公开信原文：conversation histories, memories, personalization, and other internal states ... kept private；MCP, AGENTS.md, Agent Skills, and Agent Plugins；adopt and extend / develop them together。
+
+花叔莫申 huashu-motion：主帖 https://x.com/AlchainHust/status/2130281719354060943 ，created_at 2026-12-08T12:41:55Z（北京时间 20:41）：突然发现有个自己早就关注的YouTube英文博主 AI LABS 推荐了Huashu-Motion，并且这期视频还有17万的播放；小开源项目数据一直超出预期，早就没咋宣传。GitHub API 2026-12-09 早间：stargazers_count 3547、forks_count 367、created_at 2026-10-18T12:19:27Z、pushed_at 2026-12-08T03:59:19Z（北京时间 11:59）、license MIT、language JavaScript。Releases 最新 v0.6.1 published_at 2026-11-23T06:08:01Z。README：让你的 agent 做动画、作曲，指着画面改；先读产品给三个方向；一支片子就是一个 index.html，不调用视频生成模型；作曲家模式写 ABC 谱，真乐器采样演奏，配乐本机生成不调用收费接口；23 种音效；量过 21 支真实发布片、拆过 142 支高互动片、20 种运动语言；节奏单 3 秒内有钩子、中段一次爆发；需要 Node 22 以上、Chrome、FFmpeg；目前只在 macOS 上实测过；DeepSeek V4.1 Flash 例子：22 秒，三轮意见，不到半小时，1 块 9 毛 5（作者自述）。本期未自行安装实测。
+
+副业 Mentions.so：TrustMRR https://trustmrr.com/startup/mentions-so 与 https://trustmrr.com/startup/mentions-so.md 。JSON-LD：Verified revenue all time 259553.52；last 30 days 8902.13；Current MRR 9517.17；Current customers/subscriptions 84。md：Verified payment provider API source Polar；Revenue last synced 2026-12-08T12:57:44Z（北京时间 20:57）；页面 Last updated: Dec 8, 2026, 06:57 PM。月收入时间线（md）：2026-01 $19,698；2026-02 $18,642；2026-03 $15,857；2026-04 $14,399；2026-05 $14,534；2026-06 $12,526；2026-07 $13,875；2026-08 $12,002；2026-09 $12,927；2026-10 $10,058；2026-11 $8,994；2026-12 $3,277。md 表格另列 Last 30 days $8,803，与快照 $8,902 略有差异，正文采用快照 8,902。Pricing：$49/mo Starter, $99 Pro, $199 Business, $399 Agency; prompt-volume plans up to $1,999/mo; annual plans。Founder Ojash；foundingDate 2025-06-25；Bootstrapped。创始人留言：Revenue is down from its late-2025 peak because marketing stopped；Asset sale incl. codebase, domain, brand, customers。描述中 ~90 paying subscribers 与 84 active subscriptions 不一致，正文采用 84。Last 30 days profit margin 78.0% 未讲成已核对净利润。这些是收款与经常性收入，不是利润。
+
+另：关注名单 @miles_mazy 2026-12-08T11:16Z 引用 @lievancool 长文《副业月入 7 万+，博士退学 All in AI 后我做对了什么》（海外联盟营销 + AI 工具代充，收入均为作者自述，代充涉及灰色渠道），未采用为本期副业。</description>
+      <content:encoded><![CDATA[<p># 2026-12-09 早间通勤科技与 AI 语音简报</p><p>云扬：早安 Smith，今天是十二月九号星期三。我和晓伊继续在路上陪你听。</p><p>晓伊：还是四块：科技和 AI 热闻、开源项目、赚钱副业，再加「利用类」一句话。昨天讲过阿里的哈皮万视频模型，还有盖特哈布副驾驶的融合模式；开源讲了花叔的反转叉插件，副业拆过胡克德。今天全换新的。</p><p>云扬：先讲谷歌昨天刚发的。谷歌十二月八号推出了新一代图像模型，名字叫纳米香蕉三。官方博客说，这是他们目前最好、也最精准的图像模型。它主打的变化就一个：以前改图，动一个细节，经常整张图都被重新画一遍；现在你可以只挑出画面里的某一个东西，只改它，别的地方不动。</p><p>晓伊：怎么挑？得写一大段描述吗？</p><p>云扬：不用。官方写，你点一下、随手画一圈，或者用一句话描述，它都能认出那个物体的边界，把它单独拎出来改，画面其余部分完全不动。官方举的例子挺具体：换掉海报上的标题，排版不乱；把一个产品挪个位置，光线会跟着自动调；按一个精确的颜色代码给素材换色；还能把标志导出成透明背景。</p><p>晓伊：还有别的吗？听着有点像设计软件里的图层。</p><p>云扬：对，它真的能拆图层。你可以让它把一张平的图，拆成背景、物体和文字这几层，而且被挡住的那部分，它会补上，这样你改一层，不影响别的层。在开发者接口和谷歌的创意工具弗洛，还能输出矢量图，里面的文字是活的，可以重新写、换样式、挪位置。阴影会跟着动，标签能贴着曲面走。另外它也改进了几样老本事：连续改好几轮，构图不容易跑偏；同一个人物、同一个产品，换场景也认得出是同一个；图里的文字更清楚，还能把图里的文案直接翻成别的语言。清晰度方面，原生出一千和两千像素的图，可以放大到四千和八千。</p><p>晓伊：那在哪儿能用？国内方便吗？</p><p>云扬：官方写的是，从昨天起在全球陆续推开。普通人可以在双子座应用、谷歌搜索和双子座笔记本里试；谷歌人工智能专业版、超级版这些付费订阅，还能在谷歌文档、幻灯片和云盘里用。开发者走接口，是付费档；谷歌人工智能工作室，要有付费接口密钥，或者是付费订阅。它也在接进阿多比、菲格玛的编织、康菲和虚幻引擎这些创作工具。国内能不能直接用，官方没单独说，我们也不替它下结论。每张生成或修改过的图，都带隐藏的合成身份证水印和内容凭证，可以查它是不是人工智能做的或者改过的。有一点要说明：人物和产品在多次修改里更一致，这是谷歌自己的说法，我们没有上手测过。启发就一句：图像生成正在从「一次出一张图」，变成「像在设计软件里一层一层改」；做产品图、海报、社交配图的人，值得去试一下只改一个东西这个能力。</p><p>晓伊：另一条呢？听说好几家大公司一起发了一封公开信？</p><p>云扬：对，是十二月七号，开放人工智能公司、微软、英伟达和诺申，一起发了一封公开信，叫「可互通上下文」。关注名单里的阿荣，昨天晚上九点，北京时间，也转述了这件事。信里说的「上下文」，指的是让智能体真正好用的那些东西：你的习惯和偏好，你信任哪些资料，你怎么干活，一封好邮件长什么样。</p><p>晓伊：那「可互通」是什么意思？</p><p>云扬：意思是，这些东西能在不同公司的智能体之间搬来搬去。信里举了三个例子：一份知识库，很多个智能体一起用；插件、技能和指令，只存一份，哪个智能体都能拿来用；一个智能体写出来的文档和成果，另一个智能体能接着用。他们承诺的是，已经有的标准，比如模型上下文协议、智能体说明文件、智能体技能、智能体插件，他们会采用，也会扩展；还没有标准的地方，大家一起定。</p><p>晓伊：那是不是以后聊天记录、记忆，也能跟着一起搬走？</p><p>云扬：这一点要听清楚。信里专门写了，不是所有数据都需要互通：对话历史、记忆、个性化，还有平台内部的状态，用户和平台可能都希望留在原来那个智能体或平台里。所以别指望聊天记录和记忆能跟着搬家。还有两点：这是一份承诺，不是已经定好的标准，没有具体的技术规范，没有时间表，也没有一个管理机构；而且模型上下文协议和智能体技能，最早是安特罗皮克推出来的，这次名单上没有安特罗皮克。启发是：如果你现在就把给智能体的指令、技能和资料，写成普通的文件存着，以后换工具，被一家锁住的可能性就小一些。</p><p>晓伊：开源今天讲哪个？关注名单这轮有新分享吗？</p><p>云扬：有，还是花叔。他昨天晚上八点四十一分，北京时间，发帖说，他早就关注的一个英文优兔博主，人工智能实验室，推荐了他的开源项目，花叔莫申，那期视频有十七万播放。花叔自己说，这个做产品宣传动画的小开源项目，数据一直超出他预期，毕竟他好久没怎么宣传了。</p><p>晓伊：花叔莫申，是做什么的？</p><p>云扬：它是一个给编程智能体装的技能包。仓库说明写得很直白：让你的智能体做动画、作曲，还能指着画面改。你跟克劳德代码、科德克斯这类智能体说一句，「给我的产品做个三十秒的发布片」，它会先读你的产品，给你三个方向挑，写出整支片子，自己写谱配乐，然后在浏览器里打开一个编辑器等你。哪里不满意，在画面上点一下，写下要改什么，它就只改那一处。</p><p>晓伊：片子是用视频生成模型做的吗？</p><p>云扬：不是。说明写，一支片子就是一个网页文件，画面用代码画，不调用视频生成模型，每一帧只由代码和时间决定。配乐这块比较有意思：智能体先写一份纯文本的乐谱，乐谱里的标记对齐每个场景，再由三角钢琴、弦乐和鼓组的采样演奏出来；配乐全部在你自己电脑上生成，不调用任何收费接口。它还带了二十三种音效，比如落地、打字、盖章，画面上东西落地的那一帧，配一个声音。</p><p>晓伊：它怎么保证片子不难看？</p><p>云扬：仓库说，这个技能包最大的一块，是导演方法，不是模板。他们拿二十一支真实的发布片，用工具逐支量切点、节拍和响度；又拆了一百四十二支高互动的发布片和动效片，整理出二十种运动语言。开工前先写一张节奏单：三秒内要有钩子，中间要有一次爆发。交付前还有检查，比如查被裁切、被盖住的字，查成片里一闪而过的画面。花叔还举了一个例子：把背后的模型换成深度求索的一个轻量版本，做一支二十二秒的动效片，给了三轮意见，前后不到半小时，按当时的价格花了一块九毛五。这是花叔自己的记录，我们没有复现。</p><p>晓伊：普通人电脑能跑吗？星多不多？</p><p>云扬：门槛要分开听。需要二十二以上版本的节点环境，电脑上装好克罗姆这类浏览器，还要装视频处理工具。说明写，目前只在苹果电脑系统上实测过。许可是比较宽松的麻省理工许可。星数我们今天早上核过，大约三千五百四十七个星，三百六十七个分支复制；十月十八号创建，最近一次代码推送是昨天中午十一点五十九分，北京时间。最新的发布版本是零点六点一，十一月二十三号发的。我们今天没有自己装过，所以不评价成片质量。启发是：如果你想给自己的产品做一支像样的宣传片，又不想花外包的钱，这是一个值得试的开源技能；但它本质是让编程智能体去写动画代码，第一次跑之前，先把环境装齐。</p><p>晓伊：副业今天拆哪条？最好有刚核对过的进账。</p><p>云扬：有一条，昨天刚出现在核对网站的新收录列表里，而且跟你熟的方向很近：盯品牌在人工智能回答里怎么被提到。产品叫门申斯。核对页写，它帮品牌和代理商看清楚，聊天吉皮蒂、双子座、克劳德和珀普莱克西蒂这些人工智能助手，怎么谈论他们和他们的竞争对手：曝光度、和对手比的声量占比、情绪倾向、被引用的来源，还有人工智能带来的流量和爬虫数据。另外有一档给代理商的白标版本。</p><p>晓伊：怎么收费？</p><p>云扬：核对页写的标价是按月订阅：入门档四十九美元，专业档九十九美元，商业档一百九十九美元，代理商档三百九十九美元；按提示词用量算的套餐，最高到每月一千九百九十九美元；也有年付。面向的是搜索优化代理商、顾问、企业内部的营销团队和软件品牌。</p><p>晓伊：进账对过了吗？</p><p>云扬：进账对过了。核对页是用一家叫波拉的收款服务接口核的。累计收款大约二十五万九千五百五十四美元；近三十天进账大约八千九百零二美元；当前按月经常性收入大约九千五百一十七美元，大约八十四个有效订阅。我再分开讲一遍：二十五万九千五百五十四，是累计；八千九百零二，是近三十天进账；九千五百一十七，是当前还有效的订阅折成的月跑速。三个数不能互相替代，更不能听成利润。</p><p>还有一个趋势要听。核对页的按月收入时间线是：今年一月大约一万九千六百九十八美元，四月大约一万四千三百九十九，七月大约一万三千八百七十五，十月大约一万零五十八，十一月大约八千九百九十四；十二月到八号大约三千二百七十七美元，十二月还没过完，不能跟整月比。整体是从年初一路往下走的。创始人自己留言说，收入比二零二五年底的高峰低，是因为他们停了营销，去专心做新项目；现在要把代码、域名、品牌和客户一起卖掉。核对页还有一个近三十天利润率百分之七十八的字段，我们不把它当成已经核对过的净利润。创始人写的是欧加什，二零二五年六月成立，自己掏钱做，没有融资。</p><p>晓伊：那对我们有什么启发？</p><p>云扬：启发是：品牌想知道人工智能怎么介绍自己，这件事有人愿意按月付钱，而且累计收款到了二十多万美元；但收入从年初一路往下，创始人自己说是停了营销。所以「需求存在」和「生意一直在涨」，是两回事。另外它卖的是面向海外品牌和代理商的服务，换到国内市场能不能收上钱，这一页没有给答案。</p><p>晓伊：利用类呢？</p><p>云扬：利用类还是那句：待 Smith 确认具体范围。细节等你确认后再展开。</p><p>晓伊：好，备注记下了。今天星期三，路上小心，我们明天早上见。</p><p>云扬：嗯，周三也慢一点。今天就到这儿。</p><p>备注：利用类仍待 Smith 确认具体范围。本期不催粉象方山、豆芽日常运营。关注名单（gaoqian2580、hezhiyan7、bourneliu66、miles_mazy、aronhouyu、AlchainHust、sandmrk、realchendahuang、godofprompt、hboot0230）在 2026-12-07T16:00:00Z 至 2026-12-09 早间以 `(url:github.com OR github) -is:reply` 检索，已翻完结果页（第一页 6 条且有 next_token；第二页 result_count=0、无 next_token）。命中：@AlchainHust 2026-12-08T13:00:02Z 英文版 Antigravity 橙皮书（github.com/alchaincyf/antigravity-orange-book，40 星，为手册非软件项目）；2026-12-08T12:41:55Z 称 YouTube 博主 AI LABS 推荐 Huashu-Motion 且视频 17 万播放（github.com/alchaincyf/huashu-motion），作为本期开源主讲；2026-12-08T07:40:07Z 女娲 skill 突破 40k 星（2026-04 创建的老项目里程碑）；2026-12-08T02:53:15Z 中文 Antigravity 橙皮书；@aronhouyu 2026-12-08T04:27:40Z 列出 AI 做视频开源仓库（motion-design-skill、motiondivision/motion、remotion-dev/skills、hairline 等，正文截断）；@AlchainHust 2026-12-08T00:03:59Z X Article 企业 AI 转型（昨期已记录，非项目）。</p><p>纳米香蕉三 Nano Banana 3：Google 官方博客 Introducing Nano Banana 3，Dec 08, 2026，作者 Bea Alessio、Nicole Segaran（https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/ ）。已核：our best and most precise image model yet；isolate object pixel boundaries from a simple tap, doodle, or prompt，rest of the scene completely untouched；split flat image into layers (background, objects, text)，fills in what was hidden；recolor with specific hex code，restyle text by naming a font；transparent backgrounds；SVG outputs in the API or Google Flow，fully editable text，adaptive scene effects；multi-turn consistency；subject consistency；text rendering and localization；native 1K and 2K，upscale up to 4K and 8K；SynthID watermark and C2PA Content Credentials；rolling out globally：Gemini app、Google Search、Gemini Notebook；Google AI Pro/Ultra/AI Pro for Education：Google Pics、Docs、Slides、Drive；Google Flow；builders：Antigravity、Gemini API paid tier、AI Studio with paid API key or Pro/Ultra；partners Adobe、Comfy、Figma Weave、Unreal Engine。正文未讲国内可用性（官方未单独说明）。</p><p>可互通上下文 Interoperable Context：公开信 https://interoperable-context.org/en/letter ，Last updated December 7, 2026。X News 故事 NVIDIA, OpenAI, Microsoft, and Notion Launch Interoperable Context Group（updated 2026-12-08T21:03:33Z）点名四家；The Independent AI 2026-12-08 汇总：pledge, not a standard yet: no spec, timeline or governing body；conversation history and memories may stay private；Anthropic is not on the list。@aronhouyu 2026-12-08T13:00:49Z（北京时间 21:00）转述。公开信原文：conversation histories, memories, personalization, and other internal states ... kept private；MCP, AGENTS.md, Agent Skills, and Agent Plugins；adopt and extend / develop them together。</p><p>花叔莫申 huashu-motion：主帖 https://x.com/AlchainHust/status/2130281719354060943 ，created_at 2026-12-08T12:41:55Z（北京时间 20:41）：突然发现有个自己早就关注的YouTube英文博主 AI LABS 推荐了Huashu-Motion，并且这期视频还有17万的播放；小开源项目数据一直超出预期，早就没咋宣传。GitHub API 2026-12-09 早间：stargazers_count 3547、forks_count 367、created_at 2026-10-18T12:19:27Z、pushed_at 2026-12-08T03:59:19Z（北京时间 11:59）、license MIT、language JavaScript。Releases 最新 v0.6.1 published_at 2026-11-23T06:08:01Z。README：让你的 agent 做动画、作曲，指着画面改；先读产品给三个方向；一支片子就是一个 index.html，不调用视频生成模型；作曲家模式写 ABC 谱，真乐器采样演奏，配乐本机生成不调用收费接口；23 种音效；量过 21 支真实发布片、拆过 142 支高互动片、20 种运动语言；节奏单 3 秒内有钩子、中段一次爆发；需要 Node 22 以上、Chrome、FFmpeg；目前只在 macOS 上实测过；DeepSeek V4.1 Flash 例子：22 秒，三轮意见，不到半小时，1 块 9 毛 5（作者自述）。本期未自行安装实测。</p><p>副业 Mentions.so：TrustMRR https://trustmrr.com/startup/mentions-so 与 https://trustmrr.com/startup/mentions-so.md 。JSON-LD：Verified revenue all time 259553.52；last 30 days 8902.13；Current MRR 9517.17；Current customers/subscriptions 84。md：Verified payment provider API source Polar；Revenue last synced 2026-12-08T12:57:44Z（北京时间 20:57）；页面 Last updated: Dec 8, 2026, 06:57 PM。月收入时间线（md）：2026-01 $19,698；2026-02 $18,642；2026-03 $15,857；2026-04 $14,399；2026-05 $14,534；2026-06 $12,526；2026-07 $13,875；2026-08 $12,002；2026-09 $12,927；2026-10 $10,058；2026-11 $8,994；2026-12 $3,277。md 表格另列 Last 30 days $8,803，与快照 $8,902 略有差异，正文采用快照 8,902。Pricing：$49/mo Starter, $99 Pro, $199 Business, $399 Agency; prompt-volume plans up to $1,999/mo; annual plans。Founder Ojash；foundingDate 2025-06-25；Bootstrapped。创始人留言：Revenue is down from its late-2025 peak because marketing stopped；Asset sale incl. codebase, domain, brand, customers。描述中 ~90 paying subscribers 与 84 active subscriptions 不一致，正文采用 84。Last 30 days profit margin 78.0% 未讲成已核对净利润。这些是收款与经常性收入，不是利润。</p><p>另：关注名单 @miles_mazy 2026-12-08T11:16Z 引用 @lievancool 长文《副业月入 7 万+，博士退学 All in AI 后我做对了什么》（海外联盟营销 + AI 工具代充，收入均为作者自述，代充涉及灰色渠道），未采用为本期副业。</p>]]></content:encoded>
+      <enclosure url="https://ssy1oo.github.io/smith-briefing-podcast/2026-12-09.mp3" length="5765580" type="audio/mpeg" />
+      <guid isPermaLink="false">smith-briefing-2026-12-09</guid>
+      <pubDate>Wed, 09 Dec 2026 07:30:00 +0800</pubDate>
+      <itunes:duration>12:01</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://ssy1oo.github.io/smith-briefing-podcast/cover.png" />
+    </item>
     <item>
       <title>12/8 早间通勤 AI 简报：科技与 AI 热闻、GitHub 开源项目、副业拆解与效率工作流</title>
       <itunes:title>12/8 早间通勤 AI 简报：科技与 AI 热闻、GitHub 开源项目、副业拆解与效率工作流</itunes:title>
