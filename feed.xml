@@ -26,7 +26,130 @@
       <title>Smith 早间通勤 AI 简报</title>
       <link>https://ssy1oo.github.io/smith-briefing-podcast/</link>
     </image>
-    <lastBuildDate>Thu, 10 Dec 2026 08:26:28 +0800</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 08:17:21 +0800</lastBuildDate>
+    <item>
+      <title>12/11 早间通勤 AI 简报：科技与 AI 热闻、GitHub 开源项目、副业拆解与效率工作流</title>
+      <itunes:title>12/11 早间通勤 AI 简报：科技与 AI 热闻、GitHub 开源项目、副业拆解与效率工作流</itunes:title>
+      <itunes:author>Smith AI 秘书</itunes:author>
+      <itunes:summary>云扬：早安 Smith，今天是十二月十一号星期五。我和晓伊继续在路上陪你听。</itunes:summary>
+      <description>云扬：早安 Smith，今天是十二月十一号星期五。我和晓伊继续在路上陪你听。
+
+# 2026-12-11 早间通勤科技与 AI 语音简报
+
+云扬：早安 Smith，今天是十二月十一号星期五。我和晓伊继续在路上陪你听。
+
+晓伊：还是四块：科技和 AI 热闻、开源项目、赚钱副业，再加「利用类」一句话。昨天讲过谷歌的企业版双子座智能体，还有昆仑万维的全音频模型；开源讲了内容技能，副业拆过发音教练。今天全换新的。
+
+云扬：先讲安索皮克。十二月十号，克劳德的主动型工作智能体，克劳德二重唱，结束了研究预览，不用再排队。开放给专业版、超级版、至尊版和团队版的订阅用户，苹果手机、安卓手机、苹果电脑和网页都能用，覆盖一百五十多个国家和地区；欧洲经济区、英国和瑞士暂时还不行。团队版要到十二月十七号才默认打开。
+
+晓伊：主动型，跟普通聊天有什么不一样？
+
+云扬：普通聊天是你问一句、它答一句。克劳德二重唱是一个单独的应用，一天里会自己去看你连上的邮箱、日历这些工具，不用你开口就先把活接过去。比如帮你约下一次客户电话的时间，把你一直拖着没做的幻灯片做出来，或者根据会议记录先做一个网站改版的原型。它在云端有自己的电脑和浏览器，你不在的时候也能接着干。每天早上它会给你一份简短的早报，可能包括今天的优先事项、夜里的新动静，还有当天会议的准备。
+
+晓伊：那它会不会自作主张，替我把邮件发出去？
+
+云扬：官方说，发邮件、付款这类重要动作，它的设计是先跟你确认，但它不保证每次都先问，比如你自己排好时间的任务，它就会直接跑。研究预览期间，用户嫌它问得太多。现在涉及邮件、日历和文档的活，它开始前征求同意的次数大约少了三分之一；真要你拍板的时候，会顺带给一个建议，方便你快点决定。你也可以给它定一条长期规则，比如允许它在某个团队聊天频道里直接发更新，不用每次问。付款和删除这类风险高的动作，官方说它仍然会先问你。
+
+晓伊：这次还改了什么？
+
+云扬：还有两点。一是你能看着它操作浏览器，随时接手，比如到了登录或者付款那一步，你自己来，弄完再交回给它。二是它能直接跟你的克劳德代码会话和项目沟通，不用每次弹确认。默认用的模型是克劳德作品五点五。
+
+晓伊：对中国用户来说，能用上吗？
+
+云扬：官方只说了一百五十多个国家和地区，没点名哪些能用、哪些不能用，所以这一点我们不下结论。启发是：智能体正在从「你叫它才动」，变成「它自己盯着、主动把活干到一半再交给你审」。再说一遍，主动干活的智能体，重点已经从会不会做，变成了什么时候该打断你、什么时候该自己做完。
+
+晓伊：另一条热闻呢？也跟干活有关？
+
+云扬：对，是谷歌。十二月十号，谷歌发布了两个语音转文字模型，双子座转写一号，和双子座转写实时一号。这是谷歌第一批用新命名方式的双子座音频模型。今天开发者和企业客户就能在谷歌的人工智能工作室和双子座里用上，之后也会陆续进入双子座应用和油管。
+
+晓伊：两个名字差不多，怎么区分？
+
+云扬：实时一号，是给实时场景用的，比如语音智能体接电话、嘈杂的电话线路，支持八十八种语言。它特别照顾电话那种音质差的声音、很短的口头回答，还有字母加数字的账号编码。转写一号，是给已经录好的音频用的，单段最长八小时，能给出每个词的时间点，方便做同步字幕；十五分钟以内的录音，最多能分清八个说话人。官方说，它处理录音的速度比上一代快大约百分之三十。
+
+晓伊：准确度提升了多少？
+
+云扬：都是谷歌自己报的。在一个语音榜单上，实时一号的实时转写，按词错误率和专有名词准确度都排第一，录音转写排第三。在另一个评测机构那里，实时一号的实时词错误率是百分之二点六，转写一号的录音词错误率是百分之二点二，上一代是百分之二点六。另外两个模型都能一次加入最多一千个自定义词汇，比如药名、股票代码、法律术语，让它念到的时候拼对。
+
+晓伊：这对做产品的人有什么用？
+
+云扬：如果你做会议记录、播客转文字、客服语音这类东西，可以留意两点：一是八小时的长录音能一次转完，二是自定义词汇能减少专有名词出错。当然，这些准确率都是官方数据，中文效果怎么样，要自己拿真实录音试。
+
+晓伊：开源今天讲哪个？关注名单这轮有新分享吗？
+
+云扬：有。关注名单里的迈尔斯，十二月十号中午十一点五十七分左右，北京时间，转发了博主烤妹儿的一条帖子，配文说：这画风爱了爱了，不愧是上万星的盖特哈布项目。烤妹儿那天上午十点五十九分发帖说，按粉丝点菜，上线了火柴人技能的新画风，叫极简白板风。
+
+晓伊：火柴人技能，全名叫什么？是做什么的？
+
+云扬：仓库名叫火柴人视频导演。它是一个给人工智能智能体用的技能包，你给智能体发一句话，就能拿回一条做好的火柴人视频，脚本、配音、字幕和音效都配齐。仓库说明写，它适合不露脸的油管频道、短视频和抖音海外版，一共有二十多种画风。
+
+晓伊：它有几种做法？
+
+云扬：两种。第一种叫模型引擎，用视频生成模型一段段生成连续画面，好处是画面更连贯，但要花视频模型的积分，视频越长，成本和反复重做的开销涨得越明显。第二种叫代码引擎，先用生图工具做出分层的素材，再用代码让它们动起来，在你自己电脑上渲染，说明写不需要视频模型积分，用你现有的智能体额度，加上基本的生图和配音工具就行。
+
+晓伊：流程是怎样的？会不会一句话出来就没法改？
+
+云扬：不会。以代码引擎为例，你先给一个话题、一篇文章或者一个想法，智能体先写出完整脚本，再给你前二十秒带声音的样片。你确认之后，它才自动准备素材、写代码、做动画、配字幕和声音，在本地渲染整片。成片以后哪里不满意，可以让它只改那一段，已经确认的部分保留。做完还能接着让它生成封面、标题、简介和置顶评论。
+
+晓伊：这次新出的白板风，特别在哪儿？
+
+云扬：它是代码引擎里的一种画风，灵感来自油管上一个大约四万订阅的频道。画面是干净的白底、细细的黑色手绘线条，火柴人、物件、箭头和文字一笔一笔出现，慢慢拼成一张解释图。中间还会出现选中、改字、拖动、对齐这些像是有人在电脑上现场编辑的小动作。评论区有人说，这种小动效很灵，画面干净，注意力都在文案上，适合拿来给不露脸的口播当底画面。它适合知识讲解、心理和生活习惯、流程步骤、前后对比这类内容。
+
+晓伊：免费吗？星有多少？
+
+云扬：仓库说明写，技能本身完全免费，用的是比较宽松的麻省理工许可，可以个人创作，也可以商业变现。但你接入的服务要按各自标准付费，比如智能体的订阅，生图、配音的接口费用，还有模型引擎用到的视频积分。我们今天早上核过，大约一万一千一百个星，一千八百多个分支复制；八月三号创建，最近一次代码推送是十二月十号下午三点五十三分，北京时间。我们今天没有自己装过，所以不评价成片效果。启发是：如果你想做不露脸的知识类视频，又不想每条都花视频模型的钱，代码引擎这条路值得试一下，先做二十秒样片，满意了再出整片。
+
+晓伊：副业今天拆哪条？
+
+云扬：有一个挺有意思的小产品，叫佩妮露特。它做的事很具体：美国的家得宝这类大型家居建材超市，会把清仓商品一路降价，降到最后只剩一分钱，美国人管这种叫一分钱商品。很多人专门去店里淘这些货再转卖。佩妮露特就是输入你的邮编，帮你查附近家得宝、劳氏和好市多门店的清仓价，把降价最多的、直到一分钱的商品列出来。
+
+晓伊：怎么赚钱？
+
+云扬：官网的说明是，免费账号能看到附近所有清仓商品的图片、价格和折扣，但每天只能完整解锁一个商品的名字、具体门店、条码和剩余库存。会员每月十九点九九美元，随时可以取消，解锁全部商品信息，包括一分钱商品，还有邮件提醒、价格历史这些功能。它是网页应用，不用去应用商店下载。
+
+晓伊：进账对过了吗？
+
+云扬：进账对过了。核对页是用沃普这家收款服务的接口核的，北京时间昨天晚上八点五十二分左右同步。累计收款大约六千七百五十五美元；近三十天进账大约五千八百一十九美元；当前按月经常性收入大约四千二百八十八美元，大约两百零七个有效订阅。我再分开讲一遍：六千七百五十五，是累计；五千八百一十九，是近三十天进账；四千二百八十八，是当前还有效的订阅折成的月跑速。
+
+晓伊：它才做了多久？
+
+云扬：核对页写的成立日期是今年十月二十号。按月收入看，十月大约八十美元，十一月大约四千一百三十七美元，十二月到目前大约两千五百三十八美元，十二月还没过完。它十二月四号挂出来卖，要价十五万美元。核对页还有一个近三十天利润率百分之八十的字段，我们不把它当成已经核对过的净利润。
+
+晓伊：卖家为什么要卖？
+
+云扬：卖家留言说，自己住在北非，而这个应用面向美国市场；照片墙对人工智能生成的短视频越来越严，他认为更好的增长方式，是像竞争对手那样，在美国门店里拍真实的内容，所以人在美国的买家会有很大优势。另外官网自己也提醒，家得宝没有公开的一分钱政策，店员可以拒绝按一分钱卖，商品也可能很快卖完，所以它更像一份线索清单。
+
+晓伊：那对我们有什么启发？
+
+云扬：启发是：一个很窄的信息差，帮人省掉挨个门店、挨个商品去查清仓价的时间，也能让两百来个人按月付钱，一个多月做到每月四千多美元的订阅跑速。对你来说，值得借鉴的是这种思路：找到一群有明确需求的人，把他们反复做的一件麻烦事变成订阅。当然，它面向的是美国线下零售，卖家自己也说，增长很依赖人在当地拍真实内容，照搬到国内不一定成立。
+
+晓伊：利用类呢？
+
+云扬：利用类还是那句：待 Smith 确认具体范围。细节等你确认后再展开。
+
+晓伊：好，备注记下了。今天星期五，一周快结束了，路上小心，我们明天早上见。
+
+云扬：嗯，周五也慢一点。今天就到这儿。
+
+备注：利用类仍待 Smith 确认具体范围。本期不催粉象方山、豆芽日常运营。
+
+关注名单（gaoqian2580、hezhiyan7、bourneliu66、miles_mazy、aronhouyu、AlchainHust、sandmrk、realchendahuang、godofprompt、hboot0230）2026-12-09T16:00:00Z 至 2026-12-11 早间：先以 github 关键词检索得 6 条；再翻全部原创/转发帖 4 页共 98 条（最后一页 23 条，无 next）。命中 GitHub 项目分享：@aronhouyu 2026-12-10T03:14:28Z 分享 github.com/mvanhorn/last30days-skill（11/20 期已讲，未采用）；@miles_mazy 2026-12-10T03:57:07Z（北京时间 11:57）引用 @CrazyKaomei 2026-12-10T02:59:29Z（北京时间 10:59）「火柴人 Skill【B9 - 极简白板风】上线」，链接 github.com/kaomei/stickman-video-director，作为本期开源主讲。@bourneliu66 2026-12-10T15:38:07Z 发长文介绍自家产品 A7s（a7s.ai），仓库 A7s-AI/a7s 为文档与技能仓库（4 星），核心平台为专有软件，非开源项目，未讲。@miles_mazy 询问 Awesome-Nano-Banana-3-Prompt 何时开源，无仓库链接，未讲。
+
+克劳德二重唱 Claude Duet：Anthropic changelog《Claude Duet is out of research preview》Dec 10, 2026（https://claude.com/changelog/claude-duet-out-of-research-preview ）；Anthropic 文章《Work has a new rhythm with Claude Duet》（https://claude.com/resources/articles/claude-duet-waitlist-lifted ）；AIHOT 2026-12-11 日报。已核：no waitlist；Pro, Max, Ultra, Team；iOS, Android, Mac, web；more than 150 countries；except EEA, UK, Switzerland；Team plans turn on December 17, 2026；proactive agent checks email and calendar；propose meeting time, build slide deck, prototype website update from meeting transcript；own computer and browser in cloud；morning brief；designed to check before sending email or making a purchase, but won't always ask first (scheduled task)；asks about a third less often before email/calendar/document work, includes recommendation；standing rule for a Slack channel；asks before payments and deletions；watch its browser and take over；message Claude Code sessions and projects；Claude Opus 5.5 by default；standalone app。中国是否可用官方未说明，正文不下结论。10/28 期讲过研究预览阶段，本期为正式开放的新进展。
+
+双子座转写 Gemini Transcribe 1 / Transcribe Live 1：Google 官方博客《Gemini Transcribe 1: Higher-accuracy AI speech-to-text》，Dec 10, 2026（https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/ ）；AIHOT 2026-12-11 日报。已核：first Gemini Audio models with new naming；available today in Google AI Studio and Gemini API（博客写 Gemini），rolling out in Gemini app and YouTube；Live 1 streaming, voice agents, 8kHz telephony, 88 languages；Transcribe 1 batch up to 8 hours, word-level timestamps, up to 8 speakers on recordings under 15 minutes, ~30% faster than Gemini 3.5 Transcribe；Voice Arena Live 1 #1 streaming WER and entity accuracy, #3 pre-recorded；Artificial Analysis Live 1 2.6% streaming WER, Transcribe 1 2.2% non-streaming WER down from 2.6%；up to 1,000 custom terms。均为官方自报。
+
+火柴人视频导演 Stickman Video Director：@miles_mazy 引用帖 https://x.com/miles_mazy/status/2130874425017016829 ；@CrazyKaomei 原帖 https://x.com/CrazyKaomei/status/2130859921134789022 ，链接 https://github.com/kaomei/stickman-video-director 。gh api 2026-12-11 早间：stargazers 11103、forks 1848、created_at 2026-08-03T07:44:33Z、pushed_at 2026-12-10T07:53:02Z（北京时间 15:53）、license MIT、language Python。README/README.zh-CN：one message → finished stickman video, script, voiceover, captions &amp; sound, 20+ styles；faceless YouTube, Shorts &amp; TikTok；A Model Engine 消耗视频模型积分；B Code Engine 不需要视频模型积分，本地渲染；B 模式先出脚本与前 20 秒有声样片，确认后本地渲染，成片可局部微调；封面与发布文案；B9 白板图解风灵感 @abettermind 约 4 万订阅，选中、改字、拖动；FAQ：Skill 免费 MIT，Agent 订阅、生图配音 API、A 模式视频积分另计。评论区 @loAo319528、@lujiaowanzi 提到复制粘贴、鼠标拖拽小动效、不露脸口播底画面。本期未自行安装实测。
+
+副业 PennyLoot：TrustMRR https://trustmrr.com/startup/pennyloot 与 https://trustmrr.com/startup/pennyloot.md 。Verified payment provider API source：Whop (API key)；Revenue last synced 2026-12-10T12:52:22Z（北京时间 12-10 20:52）。All time $6,755；last 30 days $5,819（+521.8%）；Current MRR $4,288；active subscriptions 207；profit margin 80.0%（未讲成已核对净利润）。月收入：2026-10 $79.98；2026-11 $4,137；2026-12 $2,538（未过完）。Founded 2026-10-20。Listed for sale，First listed 2026-12-04，Asking $150,000。卖家留言：住北非、面向美国市场、Instagram 对 AI 生成 reels 更严、在美国门店拍真实内容更利于增长。官网 https://www.pennyloot.com/ ：Home Depot, Lowe's, Costco clearance near ZIP，down to $0.01。官网博客 is-pennyloot-legit（更新 2026-11-14）：免费账号每天解锁 1 个；Membership $19.99/month；网页应用；与 Home Depot 无关联，门店可拒绝卖 penny 商品。</description>
+      <content:encoded><![CDATA[<p># 2026-12-11 早间通勤科技与 AI 语音简报</p><p>云扬：早安 Smith，今天是十二月十一号星期五。我和晓伊继续在路上陪你听。</p><p>晓伊：还是四块：科技和 AI 热闻、开源项目、赚钱副业，再加「利用类」一句话。昨天讲过谷歌的企业版双子座智能体，还有昆仑万维的全音频模型；开源讲了内容技能，副业拆过发音教练。今天全换新的。</p><p>云扬：先讲安索皮克。十二月十号，克劳德的主动型工作智能体，克劳德二重唱，结束了研究预览，不用再排队。开放给专业版、超级版、至尊版和团队版的订阅用户，苹果手机、安卓手机、苹果电脑和网页都能用，覆盖一百五十多个国家和地区；欧洲经济区、英国和瑞士暂时还不行。团队版要到十二月十七号才默认打开。</p><p>晓伊：主动型，跟普通聊天有什么不一样？</p><p>云扬：普通聊天是你问一句、它答一句。克劳德二重唱是一个单独的应用，一天里会自己去看你连上的邮箱、日历这些工具，不用你开口就先把活接过去。比如帮你约下一次客户电话的时间，把你一直拖着没做的幻灯片做出来，或者根据会议记录先做一个网站改版的原型。它在云端有自己的电脑和浏览器，你不在的时候也能接着干。每天早上它会给你一份简短的早报，可能包括今天的优先事项、夜里的新动静，还有当天会议的准备。</p><p>晓伊：那它会不会自作主张，替我把邮件发出去？</p><p>云扬：官方说，发邮件、付款这类重要动作，它的设计是先跟你确认，但它不保证每次都先问，比如你自己排好时间的任务，它就会直接跑。研究预览期间，用户嫌它问得太多。现在涉及邮件、日历和文档的活，它开始前征求同意的次数大约少了三分之一；真要你拍板的时候，会顺带给一个建议，方便你快点决定。你也可以给它定一条长期规则，比如允许它在某个团队聊天频道里直接发更新，不用每次问。付款和删除这类风险高的动作，官方说它仍然会先问你。</p><p>晓伊：这次还改了什么？</p><p>云扬：还有两点。一是你能看着它操作浏览器，随时接手，比如到了登录或者付款那一步，你自己来，弄完再交回给它。二是它能直接跟你的克劳德代码会话和项目沟通，不用每次弹确认。默认用的模型是克劳德作品五点五。</p><p>晓伊：对中国用户来说，能用上吗？</p><p>云扬：官方只说了一百五十多个国家和地区，没点名哪些能用、哪些不能用，所以这一点我们不下结论。启发是：智能体正在从「你叫它才动」，变成「它自己盯着、主动把活干到一半再交给你审」。再说一遍，主动干活的智能体，重点已经从会不会做，变成了什么时候该打断你、什么时候该自己做完。</p><p>晓伊：另一条热闻呢？也跟干活有关？</p><p>云扬：对，是谷歌。十二月十号，谷歌发布了两个语音转文字模型，双子座转写一号，和双子座转写实时一号。这是谷歌第一批用新命名方式的双子座音频模型。今天开发者和企业客户就能在谷歌的人工智能工作室和双子座里用上，之后也会陆续进入双子座应用和油管。</p><p>晓伊：两个名字差不多，怎么区分？</p><p>云扬：实时一号，是给实时场景用的，比如语音智能体接电话、嘈杂的电话线路，支持八十八种语言。它特别照顾电话那种音质差的声音、很短的口头回答，还有字母加数字的账号编码。转写一号，是给已经录好的音频用的，单段最长八小时，能给出每个词的时间点，方便做同步字幕；十五分钟以内的录音，最多能分清八个说话人。官方说，它处理录音的速度比上一代快大约百分之三十。</p><p>晓伊：准确度提升了多少？</p><p>云扬：都是谷歌自己报的。在一个语音榜单上，实时一号的实时转写，按词错误率和专有名词准确度都排第一，录音转写排第三。在另一个评测机构那里，实时一号的实时词错误率是百分之二点六，转写一号的录音词错误率是百分之二点二，上一代是百分之二点六。另外两个模型都能一次加入最多一千个自定义词汇，比如药名、股票代码、法律术语，让它念到的时候拼对。</p><p>晓伊：这对做产品的人有什么用？</p><p>云扬：如果你做会议记录、播客转文字、客服语音这类东西，可以留意两点：一是八小时的长录音能一次转完，二是自定义词汇能减少专有名词出错。当然，这些准确率都是官方数据，中文效果怎么样，要自己拿真实录音试。</p><p>晓伊：开源今天讲哪个？关注名单这轮有新分享吗？</p><p>云扬：有。关注名单里的迈尔斯，十二月十号中午十一点五十七分左右，北京时间，转发了博主烤妹儿的一条帖子，配文说：这画风爱了爱了，不愧是上万星的盖特哈布项目。烤妹儿那天上午十点五十九分发帖说，按粉丝点菜，上线了火柴人技能的新画风，叫极简白板风。</p><p>晓伊：火柴人技能，全名叫什么？是做什么的？</p><p>云扬：仓库名叫火柴人视频导演。它是一个给人工智能智能体用的技能包，你给智能体发一句话，就能拿回一条做好的火柴人视频，脚本、配音、字幕和音效都配齐。仓库说明写，它适合不露脸的油管频道、短视频和抖音海外版，一共有二十多种画风。</p><p>晓伊：它有几种做法？</p><p>云扬：两种。第一种叫模型引擎，用视频生成模型一段段生成连续画面，好处是画面更连贯，但要花视频模型的积分，视频越长，成本和反复重做的开销涨得越明显。第二种叫代码引擎，先用生图工具做出分层的素材，再用代码让它们动起来，在你自己电脑上渲染，说明写不需要视频模型积分，用你现有的智能体额度，加上基本的生图和配音工具就行。</p><p>晓伊：流程是怎样的？会不会一句话出来就没法改？</p><p>云扬：不会。以代码引擎为例，你先给一个话题、一篇文章或者一个想法，智能体先写出完整脚本，再给你前二十秒带声音的样片。你确认之后，它才自动准备素材、写代码、做动画、配字幕和声音，在本地渲染整片。成片以后哪里不满意，可以让它只改那一段，已经确认的部分保留。做完还能接着让它生成封面、标题、简介和置顶评论。</p><p>晓伊：这次新出的白板风，特别在哪儿？</p><p>云扬：它是代码引擎里的一种画风，灵感来自油管上一个大约四万订阅的频道。画面是干净的白底、细细的黑色手绘线条，火柴人、物件、箭头和文字一笔一笔出现，慢慢拼成一张解释图。中间还会出现选中、改字、拖动、对齐这些像是有人在电脑上现场编辑的小动作。评论区有人说，这种小动效很灵，画面干净，注意力都在文案上，适合拿来给不露脸的口播当底画面。它适合知识讲解、心理和生活习惯、流程步骤、前后对比这类内容。</p><p>晓伊：免费吗？星有多少？</p><p>云扬：仓库说明写，技能本身完全免费，用的是比较宽松的麻省理工许可，可以个人创作，也可以商业变现。但你接入的服务要按各自标准付费，比如智能体的订阅，生图、配音的接口费用，还有模型引擎用到的视频积分。我们今天早上核过，大约一万一千一百个星，一千八百多个分支复制；八月三号创建，最近一次代码推送是十二月十号下午三点五十三分，北京时间。我们今天没有自己装过，所以不评价成片效果。启发是：如果你想做不露脸的知识类视频，又不想每条都花视频模型的钱，代码引擎这条路值得试一下，先做二十秒样片，满意了再出整片。</p><p>晓伊：副业今天拆哪条？</p><p>云扬：有一个挺有意思的小产品，叫佩妮露特。它做的事很具体：美国的家得宝这类大型家居建材超市，会把清仓商品一路降价，降到最后只剩一分钱，美国人管这种叫一分钱商品。很多人专门去店里淘这些货再转卖。佩妮露特就是输入你的邮编，帮你查附近家得宝、劳氏和好市多门店的清仓价，把降价最多的、直到一分钱的商品列出来。</p><p>晓伊：怎么赚钱？</p><p>云扬：官网的说明是，免费账号能看到附近所有清仓商品的图片、价格和折扣，但每天只能完整解锁一个商品的名字、具体门店、条码和剩余库存。会员每月十九点九九美元，随时可以取消，解锁全部商品信息，包括一分钱商品，还有邮件提醒、价格历史这些功能。它是网页应用，不用去应用商店下载。</p><p>晓伊：进账对过了吗？</p><p>云扬：进账对过了。核对页是用沃普这家收款服务的接口核的，北京时间昨天晚上八点五十二分左右同步。累计收款大约六千七百五十五美元；近三十天进账大约五千八百一十九美元；当前按月经常性收入大约四千二百八十八美元，大约两百零七个有效订阅。我再分开讲一遍：六千七百五十五，是累计；五千八百一十九，是近三十天进账；四千二百八十八，是当前还有效的订阅折成的月跑速。</p><p>晓伊：它才做了多久？</p><p>云扬：核对页写的成立日期是今年十月二十号。按月收入看，十月大约八十美元，十一月大约四千一百三十七美元，十二月到目前大约两千五百三十八美元，十二月还没过完。它十二月四号挂出来卖，要价十五万美元。核对页还有一个近三十天利润率百分之八十的字段，我们不把它当成已经核对过的净利润。</p><p>晓伊：卖家为什么要卖？</p><p>云扬：卖家留言说，自己住在北非，而这个应用面向美国市场；照片墙对人工智能生成的短视频越来越严，他认为更好的增长方式，是像竞争对手那样，在美国门店里拍真实的内容，所以人在美国的买家会有很大优势。另外官网自己也提醒，家得宝没有公开的一分钱政策，店员可以拒绝按一分钱卖，商品也可能很快卖完，所以它更像一份线索清单。</p><p>晓伊：那对我们有什么启发？</p><p>云扬：启发是：一个很窄的信息差，帮人省掉挨个门店、挨个商品去查清仓价的时间，也能让两百来个人按月付钱，一个多月做到每月四千多美元的订阅跑速。对你来说，值得借鉴的是这种思路：找到一群有明确需求的人，把他们反复做的一件麻烦事变成订阅。当然，它面向的是美国线下零售，卖家自己也说，增长很依赖人在当地拍真实内容，照搬到国内不一定成立。</p><p>晓伊：利用类呢？</p><p>云扬：利用类还是那句：待 Smith 确认具体范围。细节等你确认后再展开。</p><p>晓伊：好，备注记下了。今天星期五，一周快结束了，路上小心，我们明天早上见。</p><p>云扬：嗯，周五也慢一点。今天就到这儿。</p><p>备注：利用类仍待 Smith 确认具体范围。本期不催粉象方山、豆芽日常运营。</p><p>关注名单（gaoqian2580、hezhiyan7、bourneliu66、miles_mazy、aronhouyu、AlchainHust、sandmrk、realchendahuang、godofprompt、hboot0230）2026-12-09T16:00:00Z 至 2026-12-11 早间：先以 github 关键词检索得 6 条；再翻全部原创/转发帖 4 页共 98 条（最后一页 23 条，无 next）。命中 GitHub 项目分享：@aronhouyu 2026-12-10T03:14:28Z 分享 github.com/mvanhorn/last30days-skill（11/20 期已讲，未采用）；@miles_mazy 2026-12-10T03:57:07Z（北京时间 11:57）引用 @CrazyKaomei 2026-12-10T02:59:29Z（北京时间 10:59）「火柴人 Skill【B9 - 极简白板风】上线」，链接 github.com/kaomei/stickman-video-director，作为本期开源主讲。@bourneliu66 2026-12-10T15:38:07Z 发长文介绍自家产品 A7s（a7s.ai），仓库 A7s-AI/a7s 为文档与技能仓库（4 星），核心平台为专有软件，非开源项目，未讲。@miles_mazy 询问 Awesome-Nano-Banana-3-Prompt 何时开源，无仓库链接，未讲。</p><p>克劳德二重唱 Claude Duet：Anthropic changelog《Claude Duet is out of research preview》Dec 10, 2026（https://claude.com/changelog/claude-duet-out-of-research-preview ）；Anthropic 文章《Work has a new rhythm with Claude Duet》（https://claude.com/resources/articles/claude-duet-waitlist-lifted ）；AIHOT 2026-12-11 日报。已核：no waitlist；Pro, Max, Ultra, Team；iOS, Android, Mac, web；more than 150 countries；except EEA, UK, Switzerland；Team plans turn on December 17, 2026；proactive agent checks email and calendar；propose meeting time, build slide deck, prototype website update from meeting transcript；own computer and browser in cloud；morning brief；designed to check before sending email or making a purchase, but won't always ask first (scheduled task)；asks about a third less often before email/calendar/document work, includes recommendation；standing rule for a Slack channel；asks before payments and deletions；watch its browser and take over；message Claude Code sessions and projects；Claude Opus 5.5 by default；standalone app。中国是否可用官方未说明，正文不下结论。10/28 期讲过研究预览阶段，本期为正式开放的新进展。</p><p>双子座转写 Gemini Transcribe 1 / Transcribe Live 1：Google 官方博客《Gemini Transcribe 1: Higher-accuracy AI speech-to-text》，Dec 10, 2026（https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/ ）；AIHOT 2026-12-11 日报。已核：first Gemini Audio models with new naming；available today in Google AI Studio and Gemini API（博客写 Gemini），rolling out in Gemini app and YouTube；Live 1 streaming, voice agents, 8kHz telephony, 88 languages；Transcribe 1 batch up to 8 hours, word-level timestamps, up to 8 speakers on recordings under 15 minutes, ~30% faster than Gemini 3.5 Transcribe；Voice Arena Live 1 #1 streaming WER and entity accuracy, #3 pre-recorded；Artificial Analysis Live 1 2.6% streaming WER, Transcribe 1 2.2% non-streaming WER down from 2.6%；up to 1,000 custom terms。均为官方自报。</p><p>火柴人视频导演 Stickman Video Director：@miles_mazy 引用帖 https://x.com/miles_mazy/status/2130874425017016829 ；@CrazyKaomei 原帖 https://x.com/CrazyKaomei/status/2130859921134789022 ，链接 https://github.com/kaomei/stickman-video-director 。gh api 2026-12-11 早间：stargazers 11103、forks 1848、created_at 2026-08-03T07:44:33Z、pushed_at 2026-12-10T07:53:02Z（北京时间 15:53）、license MIT、language Python。README/README.zh-CN：one message → finished stickman video, script, voiceover, captions &amp; sound, 20+ styles；faceless YouTube, Shorts &amp; TikTok；A Model Engine 消耗视频模型积分；B Code Engine 不需要视频模型积分，本地渲染；B 模式先出脚本与前 20 秒有声样片，确认后本地渲染，成片可局部微调；封面与发布文案；B9 白板图解风灵感 @abettermind 约 4 万订阅，选中、改字、拖动；FAQ：Skill 免费 MIT，Agent 订阅、生图配音 API、A 模式视频积分另计。评论区 @loAo319528、@lujiaowanzi 提到复制粘贴、鼠标拖拽小动效、不露脸口播底画面。本期未自行安装实测。</p><p>副业 PennyLoot：TrustMRR https://trustmrr.com/startup/pennyloot 与 https://trustmrr.com/startup/pennyloot.md 。Verified payment provider API source：Whop (API key)；Revenue last synced 2026-12-10T12:52:22Z（北京时间 12-10 20:52）。All time $6,755；last 30 days $5,819（+521.8%）；Current MRR $4,288；active subscriptions 207；profit margin 80.0%（未讲成已核对净利润）。月收入：2026-10 $79.98；2026-11 $4,137；2026-12 $2,538（未过完）。Founded 2026-10-20。Listed for sale，First listed 2026-12-04，Asking $150,000。卖家留言：住北非、面向美国市场、Instagram 对 AI 生成 reels 更严、在美国门店拍真实内容更利于增长。官网 https://www.pennyloot.com/ ：Home Depot, Lowe's, Costco clearance near ZIP，down to $0.01。官网博客 is-pennyloot-legit（更新 2026-11-14）：免费账号每天解锁 1 个；Membership $19.99/month；网页应用；与 Home Depot 无关联，门店可拒绝卖 penny 商品。</p>]]></content:encoded>
+      <enclosure url="https://ssy1oo.github.io/smith-briefing-podcast/2026-12-11.mp3" length="6222410" type="audio/mpeg" />
+      <guid isPermaLink="false">smith-briefing-2026-12-11</guid>
+      <pubDate>Fri, 11 Dec 2026 07:30:00 +0800</pubDate>
+      <itunes:duration>12:58</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://ssy1oo.github.io/smith-briefing-podcast/cover.png" />
+    </item>
     <item>
       <title>12/10 早间通勤 AI 简报：科技与 AI 热闻、GitHub 开源项目、副业拆解与效率工作流</title>
       <itunes:title>12/10 早间通勤 AI 简报：科技与 AI 热闻、GitHub 开源项目、副业拆解与效率工作流</itunes:title>
