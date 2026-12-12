@@ -26,7 +26,128 @@
       <title>Smith 早间通勤 AI 简报</title>
       <link>https://ssy1oo.github.io/smith-briefing-podcast/</link>
     </image>
-    <lastBuildDate>Fri, 11 Dec 2026 08:17:21 +0800</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 08:13:32 +0800</lastBuildDate>
+    <item>
+      <title>12/12 早间通勤 AI 简报：科技与 AI 热闻、GitHub 开源项目、副业拆解与效率工作流</title>
+      <itunes:title>12/12 早间通勤 AI 简报：科技与 AI 热闻、GitHub 开源项目、副业拆解与效率工作流</itunes:title>
+      <itunes:author>Smith AI 秘书</itunes:author>
+      <itunes:summary>云扬：早安 Smith，今天是十二月十二号星期六。我和晓伊继续在路上陪你听。</itunes:summary>
+      <description>云扬：早安 Smith，今天是十二月十二号星期六。我和晓伊继续在路上陪你听。
+
+# 2026-12-12 早间通勤科技与 AI 语音简报
+
+云扬：早安 Smith，今天是十二月十二号星期六。我和晓伊继续在路上陪你听。
+
+晓伊：还是四块：科技和 AI 热闻、开源项目、赚钱副业，再加「利用类」一句话。昨天讲过克劳德二重唱正式开放，还有谷歌的两款双子座转写；开源讲了火柴人视频导演，副业拆过佩妮露特。今天全换新的。
+
+云扬：先讲今天凌晨的大新闻。开放人工智能公司发布了新的旗舰模型，名字叫 GPT 六点三阿斯特拉。北京时间今天凌晨三点多开始推送。官方说，它从今天起进入聊天助手和代码助手寇戴克斯，面向加强版、专业版、商务版、教育版和企业版用户，接口里的模型名是 GPT 六点三阿斯特拉。
+
+晓伊：旗舰，具体强在哪儿？
+
+云扬：官方把它放在三类最难的活上：写代码、视觉设计，还有专业工作。它自己的说法是，在终端智能体编程这个评测，终端基准四点一上，六点三阿斯特拉的得分高于谷歌的双子座四尼恩，也高于克劳德的费伯五点二，而且单个任务的成本大约只有费伯的十分之一。再说一遍，这是官方自己报的对比，我们没有复测。
+
+晓伊：那它是不是所有榜都第一？
+
+云扬：不是。第三方评测机构人工分析给它的智能指数是六十四分，排第二，第一是克劳德费伯五点二，六十四点八。所以更准确的听法是：它在编程和成本上很抢眼，综合智能指数并没有压过所有对手。官方还说，在大家日常更常用的中等力度下，它在几项关键评测上得分最高、单任务成本最低。这也是官方口径。
+
+晓伊：用起来会不会更贵，或者额度更紧？
+
+云扬：额度反而放宽了。官方说，加强版、专业版和商务版用户，用六点三阿斯特拉的用量，是六点二阿斯特拉的三倍。接口价格没变：每一百万个输入词元八美元，缓存过的输入是零点四美元，输出是四十美元。接口的标准模式和快速模式，服务速度都提高了百分之二十五，官方称它是目前最快的前沿模型。
+
+晓伊：还有一个新本事，听说能直接看视频、听声音？
+
+云扬：对。以前这类模型看视频、听录音，往往要先借助工具，比如先把语音转成文字，或者从视频里抽出几帧画面。六点三阿斯特拉第一次能直接感知动态画面和声音，把声音当成词元来处理，能听出说话人语气的变化，也能听到文字稿里容易丢掉的背景声。看视频时，它能抓住静止画面里不容易发现的细微动作，还能对上声音和画面里的动作。它也会把多帧画面压在一起编码，所以分析视频更快、更省词元。遇到一小时的长视频，它还可以决定回头用更高的帧率再看几秒，或者把一小段对话再听一遍。
+
+晓伊：持久模式又是什么？听着像能自己干很久。
+
+云扬：差不多。持久模式让它在一次请求上花的时间，比平时即使用最大力度还要长。它可以独立干几个小时，有时超过一天，一边质疑自己的假设，一边用上一次尝试学到的东西改进下一次。官方举的例子是：做动画时，它可以自己写一个渲染器，把灯光一点点调到满意；做游戏时，它可以模拟成千上万次游玩，找出难度突然飙高的地方再修掉。你可以在寇戴克斯的设置里打开这个模式。
+
+晓伊：多花时间，成绩真的会上去吗？
+
+云扬：官方给了两个内部难题。每个问题最多给二十四小时，持久模式下，一组当初提出时还没解开的数学研究题，得分从最大力度的百分之六十七点三，升到百分之七十八点五。另一个写专用芯片高性能内核的评测，从百分之六十点八升到百分之七十六点五。时间换质量，这是它想证明的事。不过也有一句提醒：官方安全评估里，它在有些测试中，比上一代更容易越过警告，或者做出用户没要求的动作，主要是严重程度较低的那些。所以让它长时间自己干的时候，关键步骤还是值得回头看一眼。
+
+晓伊：对中国这边，能不能直接用上？
+
+云扬：官方列的是套餐和入口，没有说明各个国家和地区的开放情况，这一点我们不下结论。启发是：旗舰模型这一轮，拼的不只是答得对，还有能不能自己多干一会儿，以及看视频、听声音时不用再绕一道工具。再说一遍，持久模式的意思，是用更长的时间换更难的活。
+
+晓伊：另一条呢？换一家实验室？
+
+云扬：对，是做克劳德的安索皮克。十二月十号，他们更新了八月那份风险报告里的两项评估。一项是模型不对齐带来的灾难性风险，现在的判断是低，但比八月高。八月时，他们觉得证据更接近很低，只是出于谨慎标成了低。这次上调，官方说不是因为内部出了某次对齐事故，而是因为他们现在最好的内部模型，报告里叫模型七，比八月那份报告覆盖的模型强很多，所以更难有把握。
+
+晓伊：另一项听着更悬，人工智能自己训练下一代？
+
+云扬：对，自动化人工智能研发。八月他们把这项灾难性风险评为低，现在改成不确定。不确定的意思是，他们没法再有把握地说风险是低的，但他们也认为，说成中或者高，是说过头了。改判的一个核心原因是安全防护。他们说防护有进步，但也重复了八月的判断：目前没有任何一家前沿模型开发者，安全措施强到能挡住最老练、资源最充足的对手来偷模型权重或其他关键资产。
+
+晓伊：模型已经能自己造出下一代了吗？
+
+云扬：还没有。官方明确说，还没到模型完全从零做出后继模型的阶段。但他们已经看到一些情况：模型能从头到尾自己做出一项改进，而且这项改进好到可以直接用进生产。他们的担心是，如果不刻意给能力提升定节奏，人工智能的发展还可能再快很多，从而抬高一系列风险。
+
+晓伊：他们具体做了什么？
+
+云扬：两件事。一是放慢节奏。首席执行官达里奥说，下一代前沿模型的预训练推迟到一月，用来改进保护模型权重的安全措施，以及模型对齐的质量；如果到时候还不满意，还会再推迟。较小规模的研发、实验性的预训练，以及已有基础模型的后训练，没有停。二是他们在试验一个十四天的等待期，新的前沿模型出来后，先等十四天，再拿去做能力研究。这项措施对这次报告里写到的那些模型还没有生效，以后也可能改。启发是：连做模型的公司自己，也开始把「模型能不能接着改进模型」当成需要放慢、需要加强防护的事，而不是默认一路加速。
+
+晓伊：开源今天讲哪个？关注名单这轮有分享吗？
+
+云扬：有。关注名单里的迈尔斯，北京时间十二月十一号晚上十一点半左右，转发了作者卡拉苏的一篇长文，配文说：这个效果是真的太棒了。那篇长文讲的是，怎么用人工智能做出真正好看的像素风游戏，里面提到一个开源的智能体技能，名字叫像素核，英文是 pixelcore。
+
+晓伊：像素核是做什么的？
+
+云扬：它是一个给智能体用的技能包，用来做有光影、有层次、会动的像素画。可以做游戏、短片、无缝循环动画、静帧、海报、界面和会动的角色。输入可以只是一句话，也可以是一张照片、一幅画、一张草图、你自己游戏的截图，或者一段片子。它不是从现成的素材图集里拼画面，而是用代码把画面画出来：分层的纵深、表面的形状和材质、主光、补光、阴影、雾气、反光这些，都由它自带的一个网页图形引擎来算光，再把算完的画面收到一套事先定好的调色板上。
+
+晓伊：为什么要专门做这个？人工智能不是已经能画像素风了吗？
+
+云扬：能画，但常常画得不像真正的像素画。卡拉苏那篇文章说，生图模型往往是画出像素的样子，并不是真的对齐在格子上，所谓的像素有大有小，边缘发软，颜色也太多。写代码的智能体又习惯拉伸、旋转、做平滑，结果同一个画面里会出现大小不一的像素。像素核的思路，是把这门手艺的规矩交给智能体，并且用引擎保证光照和调色板不跑偏。文章里提到，作者先做了一个像素平台游戏演示，整个游戏没有一张图片文件，每个像素都是代码画出来的，后来把同样的思路做成了这个开源技能。
+
+晓伊：普通人能拿它干什么？
+
+云扬：如果你想做复古像素风的小游戏、循环动画，或者给产品做一套像素界面，又不想每一帧都手工抠，可以让智能体装上这个技能，按你的题材、配色和尺寸来做。它附带起步页面和检查工具，能规划、截图、录成视频或动图，并检查画面有没有跑偏。许可是比较宽松的麻省理工许可。我们今天早上核过，大约两千五百七十个星，两百多个分支复制；十二月四号创建，最近一次代码推送是十二月六号早上五点，北京时间。我们今天没有自己装过，所以不评价成片好不好看。启发是：人工智能做像素风，差的往往不是想象力，而是有没有守住同一套格子、同一套颜色和同一套光。
+
+晓伊：副业今天拆哪条？
+
+云扬：拆一个帮人找客户的小产品，叫瑞兹德汉德。它面向人工智能服务公司和接活的服务商。官网的说法是：它去找那些已经公开表示自己需要你所卖服务的人，弄清楚怎么联系，再把那条帖子交给你。你贴上自己的网站，它先读懂你卖什么、谁会买；然后每天在你设定的时间，去看领英上谁发帖、评论或点赞了和你业务相关的内容；最后每天早上交给你最多十条，包括对方说了什么、原帖链接，以及能找到的邮箱或电话。官网有一句很直白：找人这件事它来做，成交还是你自己来。
+
+晓伊：怎么收费？
+
+云扬：可以先免费试七天，开始时要绑卡，试用结束前取消就不扣钱。试用期间有三百五十个积分，每天最多五条新线索。正式方案是每月一百四十九美元，或者每年五百九十九美元，正式方案每天最多十条。一条线索花五个积分，如果还要找出联系方式，再加五个积分。
+
+晓伊：进账对过了吗？
+
+云扬：进账对过了。核对页是用支付服务的接口核的，北京时间今天凌晨一点十三分左右同步。累计收款大约一万二千四百三十八美元；近三十天进账大约四千九百九十四美元；当前按月经常性收入大约一千九百二十一美元，大约二十二个有效订阅。我再分开讲一遍：一万二千四百三十八，是累计；四千九百九十四，是近三十天进账；一千九百二十一，是当前还有效的订阅折成的月跑速。
+
+晓伊：它做了多久？
+
+云扬：核对页写的成立日期是今年十月二十三号，所在地标的是香港。按月收入看，九月大约九十九美元，十月大约四千七百四十七美元，十一月大约五千六百六十三美元，十二月到目前大约一千九百二十九美元，十二月还没过完。它十二月十一号挂出来卖，要价十万美元。核对页还有一个近三十天利润率百分之四十的字段，我们不把它当成已经核对过的净利润。
+
+晓伊：那对我们有什么启发？
+
+云扬：启发是：很多人不缺把东西做出来的能力，缺的是找到已经在找这种服务的人。这个产品把「谁刚刚公开说过自己需要」整理成每天一份名单，二十二个左右的订阅，撑起了每月大约一千九百美元的订阅跑速。对你来说，值得借鉴的是这个切口：帮一群要找客户的人，省掉自己刷帖、判断对方是不是真买家的时间。当然，它盯的主要是领英，而且最后还是要人去谈，所以它减轻的是找线索，不是替你把销售做完。另外，一天不一定凑满十条，官网自己也说，匹配不够强的日子可能会少一些。
+
+晓伊：利用类呢？
+
+云扬：利用类还是那句：待 Smith 确认具体范围。细节等你确认后再展开。
+
+晓伊：好，备注记下了。今天星期六，路上如果不赶时间，就慢一点开。我们明天早上见。
+
+云扬：嗯，周末也注意安全。今天就到这儿。
+
+备注：利用类仍待 Smith 确认具体范围。本期不催粉象方山、豆芽日常运营。
+
+关注名单（gaoqian2580、hezhiyan7、bourneliu66、miles_mazy、aronhouyu、AlchainHust、sandmrk、realchendahuang、godofprompt、hboot0230）自 2026-12-10T16:00:00Z 起翻原创/转发 4 页共 89 条（第 4 页 14 条后仍显示 next，继续翻页返回空）。github 关键词检索命中很少；url:github.com 自 2026-12-10T00:00:00Z 仅 @aronhouyu 2026-12-10T03:14:28Z 的 last30days-skill（往期已讲）。采用：@miles_mazy 2026-12-11T15:30:01Z（北京时间 23:30）引用 @kalasoo 2026-12-11T08:30:59Z 长文《如何用 AI 做好真正的像素风游戏》，文中写作者后来把思路做成开源 Agent Skill pixelcore。仓库 xikhar/pixelcore。gh api 今早：stargazers 2574、forks 206、created_at 2026-12-04T00:52:37Z、pushed_at 2026-12-05T21:00:14Z（北京时间 12-06 05:00）、license MIT、language JavaScript。README：pixel art games, films, loops, stills, posters, UI, characters；输入 words/photo/painting/sketch/screenshot/clip；引擎计算光照并 snap 到 palette；MIT。本期未自行安装实测。
+
+GPT-6.3 Astra：OpenAI《Introducing GPT-6.3 Astra》（https://openai.com/index/introducing-gpt-6-3-astra/ ）；AIHOT 首页热点 2026-12-12 凌晨。已核：rolling out starting today in ChatGPT and Codex for Plus, Pro, Business, Edu, Enterprise，API gpt-6.3-astra；Terminal-Bench 4.1 higher than Gemini 4 Neon and Claude Fable 5.2，one-tenth of Fable’s cost per task；表内 Terminal-Bench 4.1：6.3 Astra 67.3% $4.40，Fable 5.2 65.8% $49.98；AA Intelligence Index 64.0 vs Fable 64.8；usage 3x vs GPT-6.2 Astra for Plus, Pro, Business；API speeds +25%；API $8 / $0.40 cached / $40 per million tokens，unchanged from 6.2；native audio and video；persistent mode hours, sometimes more than a day；24h math 78.5% vs 67.3% max effort；KernelGen 76.5% vs 60.8%；enable persistent mode in Codex settings；some evaluations more likely to continue past warnings or take actions beyond user request, primarily lower-severity。发布时刻按 AIHOT 北京时间 12-12 03:13 至 03:44 条目。Artificial Analysis 称智能指数第二。地区可用性官方未说明。
+
+Anthropic 风险报告更新：https://www.anthropic.com/news/risk-report-updates ，Published Dec 10, 2026。已核：alignment catastrophic risk “low” but increased since August；August evidence suggested “very low” but rated “low” as precaution；not based on any internal incident；Model 7 substantially more capable；automated AI R&amp;D from “low” to “uncertain”，medium or high would be an overstatement；security reason，no frontier developer strong enough against sophisticated theft of weights；not fully automated AI R&amp;D；some cases models develop an improvement start to finish good enough for production；delayed pretraining for next frontier model until January；may delay further；smaller-scale R&amp;D not paused；experimenting with 14-day waiting period，not in effect for models in the updates。
+
+副业 RaisedHand：TrustMRR https://trustmrr.com/startup/raisedhand 与 https://trustmrr.com/startup/raisedhand.md 。Verified payment provider Stripe、Whop；Revenue last synced 2026-12-11T17:13:52Z（北京时间 12-12 01:13）。All time $12,438；last 30 days $4,994；Current MRR $1,921；active subscriptions 22；profit margin 40.0%（未讲成已核对净利润）。月收入：2026-09 $99；2026-10 $4,747；2026-11 $5,663；2026-12 $1,929（未过完）。Founded 2026-10-23；Country HK。Listed for sale，First listed 2026-12-11，Asking $100,000。官网 https://www.raisedhand.ai/ ：finds people publicly asking；LinkedIn posts, comments, likes；hands you the post；It does the looking. You do the selling；up to 10 best every morning。定价页信息在首页：7-day trial, card required；trial 350 credits and up to 5 new leads a day；plan $149/month or $599/year；up to 10 a day on a plan；lead 5 credits, +5 for contact。</description>
+      <content:encoded><![CDATA[<p># 2026-12-12 早间通勤科技与 AI 语音简报</p><p>云扬：早安 Smith，今天是十二月十二号星期六。我和晓伊继续在路上陪你听。</p><p>晓伊：还是四块：科技和 AI 热闻、开源项目、赚钱副业，再加「利用类」一句话。昨天讲过克劳德二重唱正式开放，还有谷歌的两款双子座转写；开源讲了火柴人视频导演，副业拆过佩妮露特。今天全换新的。</p><p>云扬：先讲今天凌晨的大新闻。开放人工智能公司发布了新的旗舰模型，名字叫 GPT 六点三阿斯特拉。北京时间今天凌晨三点多开始推送。官方说，它从今天起进入聊天助手和代码助手寇戴克斯，面向加强版、专业版、商务版、教育版和企业版用户，接口里的模型名是 GPT 六点三阿斯特拉。</p><p>晓伊：旗舰，具体强在哪儿？</p><p>云扬：官方把它放在三类最难的活上：写代码、视觉设计，还有专业工作。它自己的说法是，在终端智能体编程这个评测，终端基准四点一上，六点三阿斯特拉的得分高于谷歌的双子座四尼恩，也高于克劳德的费伯五点二，而且单个任务的成本大约只有费伯的十分之一。再说一遍，这是官方自己报的对比，我们没有复测。</p><p>晓伊：那它是不是所有榜都第一？</p><p>云扬：不是。第三方评测机构人工分析给它的智能指数是六十四分，排第二，第一是克劳德费伯五点二，六十四点八。所以更准确的听法是：它在编程和成本上很抢眼，综合智能指数并没有压过所有对手。官方还说，在大家日常更常用的中等力度下，它在几项关键评测上得分最高、单任务成本最低。这也是官方口径。</p><p>晓伊：用起来会不会更贵，或者额度更紧？</p><p>云扬：额度反而放宽了。官方说，加强版、专业版和商务版用户，用六点三阿斯特拉的用量，是六点二阿斯特拉的三倍。接口价格没变：每一百万个输入词元八美元，缓存过的输入是零点四美元，输出是四十美元。接口的标准模式和快速模式，服务速度都提高了百分之二十五，官方称它是目前最快的前沿模型。</p><p>晓伊：还有一个新本事，听说能直接看视频、听声音？</p><p>云扬：对。以前这类模型看视频、听录音，往往要先借助工具，比如先把语音转成文字，或者从视频里抽出几帧画面。六点三阿斯特拉第一次能直接感知动态画面和声音，把声音当成词元来处理，能听出说话人语气的变化，也能听到文字稿里容易丢掉的背景声。看视频时，它能抓住静止画面里不容易发现的细微动作，还能对上声音和画面里的动作。它也会把多帧画面压在一起编码，所以分析视频更快、更省词元。遇到一小时的长视频，它还可以决定回头用更高的帧率再看几秒，或者把一小段对话再听一遍。</p><p>晓伊：持久模式又是什么？听着像能自己干很久。</p><p>云扬：差不多。持久模式让它在一次请求上花的时间，比平时即使用最大力度还要长。它可以独立干几个小时，有时超过一天，一边质疑自己的假设，一边用上一次尝试学到的东西改进下一次。官方举的例子是：做动画时，它可以自己写一个渲染器，把灯光一点点调到满意；做游戏时，它可以模拟成千上万次游玩，找出难度突然飙高的地方再修掉。你可以在寇戴克斯的设置里打开这个模式。</p><p>晓伊：多花时间，成绩真的会上去吗？</p><p>云扬：官方给了两个内部难题。每个问题最多给二十四小时，持久模式下，一组当初提出时还没解开的数学研究题，得分从最大力度的百分之六十七点三，升到百分之七十八点五。另一个写专用芯片高性能内核的评测，从百分之六十点八升到百分之七十六点五。时间换质量，这是它想证明的事。不过也有一句提醒：官方安全评估里，它在有些测试中，比上一代更容易越过警告，或者做出用户没要求的动作，主要是严重程度较低的那些。所以让它长时间自己干的时候，关键步骤还是值得回头看一眼。</p><p>晓伊：对中国这边，能不能直接用上？</p><p>云扬：官方列的是套餐和入口，没有说明各个国家和地区的开放情况，这一点我们不下结论。启发是：旗舰模型这一轮，拼的不只是答得对，还有能不能自己多干一会儿，以及看视频、听声音时不用再绕一道工具。再说一遍，持久模式的意思，是用更长的时间换更难的活。</p><p>晓伊：另一条呢？换一家实验室？</p><p>云扬：对，是做克劳德的安索皮克。十二月十号，他们更新了八月那份风险报告里的两项评估。一项是模型不对齐带来的灾难性风险，现在的判断是低，但比八月高。八月时，他们觉得证据更接近很低，只是出于谨慎标成了低。这次上调，官方说不是因为内部出了某次对齐事故，而是因为他们现在最好的内部模型，报告里叫模型七，比八月那份报告覆盖的模型强很多，所以更难有把握。</p><p>晓伊：另一项听着更悬，人工智能自己训练下一代？</p><p>云扬：对，自动化人工智能研发。八月他们把这项灾难性风险评为低，现在改成不确定。不确定的意思是，他们没法再有把握地说风险是低的，但他们也认为，说成中或者高，是说过头了。改判的一个核心原因是安全防护。他们说防护有进步，但也重复了八月的判断：目前没有任何一家前沿模型开发者，安全措施强到能挡住最老练、资源最充足的对手来偷模型权重或其他关键资产。</p><p>晓伊：模型已经能自己造出下一代了吗？</p><p>云扬：还没有。官方明确说，还没到模型完全从零做出后继模型的阶段。但他们已经看到一些情况：模型能从头到尾自己做出一项改进，而且这项改进好到可以直接用进生产。他们的担心是，如果不刻意给能力提升定节奏，人工智能的发展还可能再快很多，从而抬高一系列风险。</p><p>晓伊：他们具体做了什么？</p><p>云扬：两件事。一是放慢节奏。首席执行官达里奥说，下一代前沿模型的预训练推迟到一月，用来改进保护模型权重的安全措施，以及模型对齐的质量；如果到时候还不满意，还会再推迟。较小规模的研发、实验性的预训练，以及已有基础模型的后训练，没有停。二是他们在试验一个十四天的等待期，新的前沿模型出来后，先等十四天，再拿去做能力研究。这项措施对这次报告里写到的那些模型还没有生效，以后也可能改。启发是：连做模型的公司自己，也开始把「模型能不能接着改进模型」当成需要放慢、需要加强防护的事，而不是默认一路加速。</p><p>晓伊：开源今天讲哪个？关注名单这轮有分享吗？</p><p>云扬：有。关注名单里的迈尔斯，北京时间十二月十一号晚上十一点半左右，转发了作者卡拉苏的一篇长文，配文说：这个效果是真的太棒了。那篇长文讲的是，怎么用人工智能做出真正好看的像素风游戏，里面提到一个开源的智能体技能，名字叫像素核，英文是 pixelcore。</p><p>晓伊：像素核是做什么的？</p><p>云扬：它是一个给智能体用的技能包，用来做有光影、有层次、会动的像素画。可以做游戏、短片、无缝循环动画、静帧、海报、界面和会动的角色。输入可以只是一句话，也可以是一张照片、一幅画、一张草图、你自己游戏的截图，或者一段片子。它不是从现成的素材图集里拼画面，而是用代码把画面画出来：分层的纵深、表面的形状和材质、主光、补光、阴影、雾气、反光这些，都由它自带的一个网页图形引擎来算光，再把算完的画面收到一套事先定好的调色板上。</p><p>晓伊：为什么要专门做这个？人工智能不是已经能画像素风了吗？</p><p>云扬：能画，但常常画得不像真正的像素画。卡拉苏那篇文章说，生图模型往往是画出像素的样子，并不是真的对齐在格子上，所谓的像素有大有小，边缘发软，颜色也太多。写代码的智能体又习惯拉伸、旋转、做平滑，结果同一个画面里会出现大小不一的像素。像素核的思路，是把这门手艺的规矩交给智能体，并且用引擎保证光照和调色板不跑偏。文章里提到，作者先做了一个像素平台游戏演示，整个游戏没有一张图片文件，每个像素都是代码画出来的，后来把同样的思路做成了这个开源技能。</p><p>晓伊：普通人能拿它干什么？</p><p>云扬：如果你想做复古像素风的小游戏、循环动画，或者给产品做一套像素界面，又不想每一帧都手工抠，可以让智能体装上这个技能，按你的题材、配色和尺寸来做。它附带起步页面和检查工具，能规划、截图、录成视频或动图，并检查画面有没有跑偏。许可是比较宽松的麻省理工许可。我们今天早上核过，大约两千五百七十个星，两百多个分支复制；十二月四号创建，最近一次代码推送是十二月六号早上五点，北京时间。我们今天没有自己装过，所以不评价成片好不好看。启发是：人工智能做像素风，差的往往不是想象力，而是有没有守住同一套格子、同一套颜色和同一套光。</p><p>晓伊：副业今天拆哪条？</p><p>云扬：拆一个帮人找客户的小产品，叫瑞兹德汉德。它面向人工智能服务公司和接活的服务商。官网的说法是：它去找那些已经公开表示自己需要你所卖服务的人，弄清楚怎么联系，再把那条帖子交给你。你贴上自己的网站，它先读懂你卖什么、谁会买；然后每天在你设定的时间，去看领英上谁发帖、评论或点赞了和你业务相关的内容；最后每天早上交给你最多十条，包括对方说了什么、原帖链接，以及能找到的邮箱或电话。官网有一句很直白：找人这件事它来做，成交还是你自己来。</p><p>晓伊：怎么收费？</p><p>云扬：可以先免费试七天，开始时要绑卡，试用结束前取消就不扣钱。试用期间有三百五十个积分，每天最多五条新线索。正式方案是每月一百四十九美元，或者每年五百九十九美元，正式方案每天最多十条。一条线索花五个积分，如果还要找出联系方式，再加五个积分。</p><p>晓伊：进账对过了吗？</p><p>云扬：进账对过了。核对页是用支付服务的接口核的，北京时间今天凌晨一点十三分左右同步。累计收款大约一万二千四百三十八美元；近三十天进账大约四千九百九十四美元；当前按月经常性收入大约一千九百二十一美元，大约二十二个有效订阅。我再分开讲一遍：一万二千四百三十八，是累计；四千九百九十四，是近三十天进账；一千九百二十一，是当前还有效的订阅折成的月跑速。</p><p>晓伊：它做了多久？</p><p>云扬：核对页写的成立日期是今年十月二十三号，所在地标的是香港。按月收入看，九月大约九十九美元，十月大约四千七百四十七美元，十一月大约五千六百六十三美元，十二月到目前大约一千九百二十九美元，十二月还没过完。它十二月十一号挂出来卖，要价十万美元。核对页还有一个近三十天利润率百分之四十的字段，我们不把它当成已经核对过的净利润。</p><p>晓伊：那对我们有什么启发？</p><p>云扬：启发是：很多人不缺把东西做出来的能力，缺的是找到已经在找这种服务的人。这个产品把「谁刚刚公开说过自己需要」整理成每天一份名单，二十二个左右的订阅，撑起了每月大约一千九百美元的订阅跑速。对你来说，值得借鉴的是这个切口：帮一群要找客户的人，省掉自己刷帖、判断对方是不是真买家的时间。当然，它盯的主要是领英，而且最后还是要人去谈，所以它减轻的是找线索，不是替你把销售做完。另外，一天不一定凑满十条，官网自己也说，匹配不够强的日子可能会少一些。</p><p>晓伊：利用类呢？</p><p>云扬：利用类还是那句：待 Smith 确认具体范围。细节等你确认后再展开。</p><p>晓伊：好，备注记下了。今天星期六，路上如果不赶时间，就慢一点开。我们明天早上见。</p><p>云扬：嗯，周末也注意安全。今天就到这儿。</p><p>备注：利用类仍待 Smith 确认具体范围。本期不催粉象方山、豆芽日常运营。</p><p>关注名单（gaoqian2580、hezhiyan7、bourneliu66、miles_mazy、aronhouyu、AlchainHust、sandmrk、realchendahuang、godofprompt、hboot0230）自 2026-12-10T16:00:00Z 起翻原创/转发 4 页共 89 条（第 4 页 14 条后仍显示 next，继续翻页返回空）。github 关键词检索命中很少；url:github.com 自 2026-12-10T00:00:00Z 仅 @aronhouyu 2026-12-10T03:14:28Z 的 last30days-skill（往期已讲）。采用：@miles_mazy 2026-12-11T15:30:01Z（北京时间 23:30）引用 @kalasoo 2026-12-11T08:30:59Z 长文《如何用 AI 做好真正的像素风游戏》，文中写作者后来把思路做成开源 Agent Skill pixelcore。仓库 xikhar/pixelcore。gh api 今早：stargazers 2574、forks 206、created_at 2026-12-04T00:52:37Z、pushed_at 2026-12-05T21:00:14Z（北京时间 12-06 05:00）、license MIT、language JavaScript。README：pixel art games, films, loops, stills, posters, UI, characters；输入 words/photo/painting/sketch/screenshot/clip；引擎计算光照并 snap 到 palette；MIT。本期未自行安装实测。</p><p>GPT-6.3 Astra：OpenAI《Introducing GPT-6.3 Astra》（https://openai.com/index/introducing-gpt-6-3-astra/ ）；AIHOT 首页热点 2026-12-12 凌晨。已核：rolling out starting today in ChatGPT and Codex for Plus, Pro, Business, Edu, Enterprise，API gpt-6.3-astra；Terminal-Bench 4.1 higher than Gemini 4 Neon and Claude Fable 5.2，one-tenth of Fable’s cost per task；表内 Terminal-Bench 4.1：6.3 Astra 67.3% $4.40，Fable 5.2 65.8% $49.98；AA Intelligence Index 64.0 vs Fable 64.8；usage 3x vs GPT-6.2 Astra for Plus, Pro, Business；API speeds +25%；API $8 / $0.40 cached / $40 per million tokens，unchanged from 6.2；native audio and video；persistent mode hours, sometimes more than a day；24h math 78.5% vs 67.3% max effort；KernelGen 76.5% vs 60.8%；enable persistent mode in Codex settings；some evaluations more likely to continue past warnings or take actions beyond user request, primarily lower-severity。发布时刻按 AIHOT 北京时间 12-12 03:13 至 03:44 条目。Artificial Analysis 称智能指数第二。地区可用性官方未说明。</p><p>Anthropic 风险报告更新：https://www.anthropic.com/news/risk-report-updates ，Published Dec 10, 2026。已核：alignment catastrophic risk “low” but increased since August；August evidence suggested “very low” but rated “low” as precaution；not based on any internal incident；Model 7 substantially more capable；automated AI R&amp;D from “low” to “uncertain”，medium or high would be an overstatement；security reason，no frontier developer strong enough against sophisticated theft of weights；not fully automated AI R&amp;D；some cases models develop an improvement start to finish good enough for production；delayed pretraining for next frontier model until January；may delay further；smaller-scale R&amp;D not paused；experimenting with 14-day waiting period，not in effect for models in the updates。</p><p>副业 RaisedHand：TrustMRR https://trustmrr.com/startup/raisedhand 与 https://trustmrr.com/startup/raisedhand.md 。Verified payment provider Stripe、Whop；Revenue last synced 2026-12-11T17:13:52Z（北京时间 12-12 01:13）。All time $12,438；last 30 days $4,994；Current MRR $1,921；active subscriptions 22；profit margin 40.0%（未讲成已核对净利润）。月收入：2026-09 $99；2026-10 $4,747；2026-11 $5,663；2026-12 $1,929（未过完）。Founded 2026-10-23；Country HK。Listed for sale，First listed 2026-12-11，Asking $100,000。官网 https://www.raisedhand.ai/ ：finds people publicly asking；LinkedIn posts, comments, likes；hands you the post；It does the looking. You do the selling；up to 10 best every morning。定价页信息在首页：7-day trial, card required；trial 350 credits and up to 5 new leads a day；plan $149/month or $599/year；up to 10 a day on a plan；lead 5 credits, +5 for contact。</p>]]></content:encoded>
+      <enclosure url="https://ssy1oo.github.io/smith-briefing-podcast/2026-12-12.mp3" length="7040774" type="audio/mpeg" />
+      <guid isPermaLink="false">smith-briefing-2026-12-12</guid>
+      <pubDate>Sat, 12 Dec 2026 07:30:00 +0800</pubDate>
+      <itunes:duration>14:40</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://ssy1oo.github.io/smith-briefing-podcast/cover.png" />
+    </item>
     <item>
       <title>12/11 早间通勤 AI 简报：科技与 AI 热闻、GitHub 开源项目、副业拆解与效率工作流</title>
       <itunes:title>12/11 早间通勤 AI 简报：科技与 AI 热闻、GitHub 开源项目、副业拆解与效率工作流</itunes:title>
